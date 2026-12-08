@@ -1,0 +1,60 @@
+box((0,0,-0.5),(400,400,1.0),mat('grass',(150,196,130)));box((20,0,0.01),(200,4.4,0.02),mat('road',(110,114,124)))
+for k in range(-12,30): box((k*3.0,0,0.03),(1.4,0.14,0.02),WHITE)
+box((20,3.0,0.06),(200,1.8,0.12),mat('walk',(200,200,206)))
+for k in range(14):
+    x=-20+6*k;c=((236,170,120),(170,200,220),(240,220,160),(200,170,210),(170,214,170))[k%5]
+    box((x,8,1.9),(4.8,4,3.8),mat('h%d'%(k%5),c));Poly([(-2.9,0),(2.9,0),(0,1.9)],((190,80,70),(90,110,150),(160,100,70),(110,90,130),(190,120,60))[k%5],-2.2,2.2).o.location=(x,8,3.8)
+    box((x-1.1,5.98,1.0),(0.9,0.06,2.0),mat('door',(70,50,40)));box((x+0.9,5.98,2.2),(1.3,0.06,1.1),mat('wday',(130,180,214)))
+sph((40,150,46),5,mat('sun',(255,230,120)))
+for cx in (-34,-8,22,60,110,140):
+    for kk in range(4): sph((cx+kk*5,150,40+3*math.sin(kk*2.1+cx)),6*(0.8+0.25*math.cos(kk)),WHITE)
+# ramp area at x=120
+RX=120.0;Poly([(-0.01,0),(7,2.4),(45,2.4),(45,0)],(110,114,124),-2.2,2.2).o.location=(RX,0,0);box((RX,0,0.01),(60,4.4,0.02),mat('road',(110,114,124)))
+for k in range(7): cyl((RX-6+7*k,6,1.2+ (2.4 if k>1 else 0)),0.25,2.4,WOOD);sph((RX-6+7*k,6,3.4+(2.4 if k>1 else 0)),1.6,mat('leaf',(90,170,100)))
+box((RX+25,5,1.2),(44,5,2.4),mat('grass',(150,196,130)))
+TEAL=mat('teal',(40,170,170));ORG=mat('lhorg',(245,140,30));REDM=mat('red',(214,62,40));SILV=mat('silver',(200,204,214))
+def qmark(parent,loc,s=1.0,ny=-1):
+    e=empty(loc);e.parent=parent
+    for l,sz in (((0,0,0.3),(0.3,0.03,0.08)),((0.12,0,0.2),(0.08,0.03,0.22)),((0.04,0,0.09),(0.2,0.03,0.08)),((-0.03,0,0.0),(0.08,0.03,0.14)),((-0.03,0,-0.18),(0.09,0.03,0.09))): box(l,sz,ORG,parent=e)
+    e.scale=(s,s,s);return e
+def mkwheel(parent,x,r=0.42,w=0.2):
+    e=empty((x,0,r));e.parent=parent;ycyl((0,0,0),r,w,DARKM,parent=e);ycyl((0,0,0),r*0.5,w+0.04,SILV,parent=e);box((0,0,0),(r*1.7,w+0.06,0.06),WHITE,parent=e);return e
+SC=empty((0,0,-90));box((0,0,0.55),(1.5,0.5,0.25),TEAL,parent=SC);box((-0.55,0,0.95),(0.95,0.56,0.6),TEAL,parent=SC);box((-0.45,0,1.3),(1.0,0.5,0.12),DARKM,parent=SC);box((0.75,0,1.1),(0.14,0.6,1.3),TEAL,rot=(0,-0.25,0),parent=SC);box((0.6,0,1.85),(0.1,0.95,0.1),DARKM,parent=SC);sph((0.85,0,1.55),0.14,mat('lamp',(255,240,170)),parent=SC)
+box((-0.55,-0.285,0.98),(0.6,0.02,0.44),WHITE,parent=SC);qmark(SC,(-0.55,-0.31,0.93),0.8);SCW=[mkwheel(SC,-0.85),mkwheel(SC,0.85)]
+BC=empty((0,0,-90));box((0,0,0.75),(1.1,0.05,0.06),REDM,parent=BC);box((-0.25,0,0.6),(0.06,0.05,0.5),REDM,rot=(0,0.3,0),parent=BC);box((0.35,0,0.75),(0.06,0.05,0.7),REDM,rot=(0,-0.3,0),parent=BC);box((-0.3,0,1.05),(0.35,0.16,0.06),DARKM,parent=BC);box((0.45,0,1.15),(0.06,0.6,0.06),DARKM,parent=BC);BCW=[mkwheel(BC,-0.6,0.45,0.06),mkwheel(BC,0.6,0.45,0.06)]
+MB=empty((0,0,-90));box((0,0,0.75),(1.4,0.34,0.4),mat('mbike',(214,62,40)),parent=MB);box((0.15,0,1.05),(0.6,0.36,0.3),mat('mbike',(214,62,40)),parent=MB);box((-0.4,0,1.05),(0.7,0.34,0.12),DARKM,parent=MB);box((0.62,0,1.25),(0.08,0.8,0.08),DARKM,parent=MB);box((0.6,0,0.95),(0.08,0.08,0.7),DARKM,rot=(0,-0.3,0),parent=MB);MBW=[mkwheel(MB,-0.7,0.45,0.16),mkwheel(MB,0.75,0.45,0.16)]
+YOU=mkp((60,130,200));PASS=mkp((250,200,80),pants=(90,60,50));RID=mkp((120,90,170))
+for p in (YOU,RID): sph((0,0,3.1),0.47,DARKM,parent=p['r'])
+box((0.19,0,2.05),(0.02,0.4,0.36),WHITE,parent=YOU['r']);q=qmark(YOU['r'],(0.21,0,2.0),0.55);q.rotation_euler=(0,0,PI/2)
+# traffic light
+cyl((3.2,2.4,2.3),0.1,4.6,GRAY);box((3.2,2.3,4.4),(0.5,0.3,1.4),DARKM)
+LR=[sph((3.2,2.14,4.85),0.17,mat('ron',(255,60,50))),sph((3.2,2.14,4.85),0.17,mat('roff',(90,40,40)))];LG=[sph((3.2,2.14,3.95),0.17,mat('gon',(80,240,110))),sph((3.2,2.14,3.95),0.17,mat('goff',(40,80,50)))];sph((3.2,2.14,4.4),0.17,mat('yoff',(110,100,50)))
+def mkgear(r):
+    e=empty((0,0,-90));ycyl((0,0,0),r,0.16,SILV,parent=e);ycyl((0,0,0),r*0.3,0.2,DARKM,parent=e)
+    n=max(6,int(r*16))
+    for k in range(n): a=2*PI*k/n;box((math.cos(a)*(r+0.05),0,math.sin(a)*(r+0.05)),(0.14,0.16,0.12),SILV,rot=(0,-a,0),parent=e)
+    return e
+GEAR=[mkgear(0.35),mkgear(0.55),mkgear(0.75)]
+# CVT studio at y=-60
+CX,CY,FZ,RZ,DD=0.0,-60.0,1.9,5.3,3.4
+box((CX,CY+3,5),(16,0.3,14),mat('cboard',(44,54,86)));box((CX,CY,-0.02),(80,60,0.1),mat('cfloor',(70,80,110)))
+PGM=mat('pulley',(196,200,212));PGM2=mat('pulley2',(160,166,182))
+ENG=box((CX-0.7,CY+1.25,FZ),(3.4,1.2,2.3),mat('eng',(96,108,136)));box((CX-1.9,CY+1.25,FZ+1.4),(0.9,1.0,0.8),mat('eng2',(120,132,160)))
+def ring(parent,r=1.35,n=30):
+    for k in range(n): a=2*PI*k/n;box((r*math.cos(a),0,r*math.sin(a)),(0.3,0.1,0.09),PGM,rot=(0,-a+PI/2,0),parent=parent)
+    ycyl((0,0,0),0.3,0.1,PGM,parent=parent)
+FPR=empty((CX,CY,FZ));FA=ycyl((0,0.2,0),1.35,0.1,PGM2,parent=FPR);FB=empty((0,-0.3,0));FB.parent=FPR;ring(FB)
+for k in range(3): box((0,0,0),(2.6,0.06,0.09),PGM,rot=(0,k*PI/3,0),parent=FB)
+ycyl((0,-0.1,0),0.22,0.9,DARKM,parent=FPR)
+ROL=[]
+for k in range(6):
+    r=empty((0,0,0));r.parent=FB;sph((0,-0.12,0),0.15,ORG,parent=r)
+    for sx in (-1,1): sph((sx*0.06,-0.25,0.03),0.045,WHITE,parent=r);sph((sx*0.06,-0.285,0.03),0.02,DARKM,parent=r)
+    ROL.append(r)
+RPR=empty((CX,CY,RZ));RA=ycyl((0,0.2,0),1.35,0.1,PGM2,parent=RPR);RB=empty((0,-0.2,0));RB.parent=RPR;ring(RB)
+for k in range(3): box((0,0,0),(2.6,0.06,0.09),PGM,rot=(0,k*PI/3,0),parent=RB)
+ycyl((0,-0.3,0),0.2,1.4,DARKM,parent=RPR)
+SPR=[ycyl((CX,CY,RZ),0.42,0.05,mat('spring',(250,210,90))) for k in range(5)];ycyl((CX,CY-1.0,RZ),0.5,0.06,DARKM)
+WHR=empty((CX,CY+1.1,RZ));ycyl((0,0,0),1.95,0.5,DARKM,parent=WHR);ycyl((0,-0.02,0),1.5,0.5,mat('rim',(120,126,140)),parent=WHR)
+for k in range(3): box((0,-0.28,0),(2.9,0.03,0.12),WHITE,rot=(0,k*PI/3,0),parent=WHR)
+NB=64;BELT=[box((0,0,-90),(0.24,0.2,0.15),mat('belt%d'%(k%2),((36,38,46),(86,90,104))[k%2])) for k in range(NB)]

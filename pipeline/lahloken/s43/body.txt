@@ -1,0 +1,68 @@
+ORG=mat('lhorg',(245,140,30));REDM=mat('red',(214,62,40));SILV=mat('silver',(200,204,214));KERM=mat('kernel',(246,178,40));CREAM=mat('cream',(255,246,214));POPM=mat('pop',(255,250,236));CARM=mat('caramel',(196,128,50));OILM=mat('oil',(250,214,110));WATM=mat('water',(70,150,240))
+box((0,0,-0.5),(240,80,1.0),mat('floor',(196,170,140)));box((0,6,6),(240,0.3,14),mat('wall',(244,232,204)))
+box((-2,0.5,1.0),(40,4.5,2.0),WOOD2);box((-2,-1.76,1.0),(40,0.04,1.6),WOOD)
+for k in range(-4,4): box((k*5-1,5.8,7.2),(3.2,0.1,2.2),mat('tilew',(214,236,240)))
+def qmark(parent,loc,s=1.0):
+    e=empty(loc);e.parent=parent
+    for l,sz in (((0,0,0.3),(0.3,0.03,0.08)),((0.12,0,0.2),(0.08,0.03,0.22)),((0.04,0,0.09),(0.2,0.03,0.08)),((-0.03,0,0.0),(0.08,0.03,0.14)),((-0.03,0,-0.18),(0.09,0.03,0.09))): box(l,sz,ORG,parent=e)
+    e.scale=(s,s,s);return e
+FX=[]
+def face(e,y,z,dx=0.16,r=0.11):
+    for sx in (-1,1): FX.append(sph((sx*dx,y,z),r,WHITE,parent=e));FX.append(sph((sx*dx,y-r*0.75,z),r*0.45,DARKM,parent=e))
+def limbs(e,w,ah):
+    A=[]
+    for sx in (-1,1):
+        cyl((sx*w*0.45,0,0.12),0.05,0.24,DARKM,parent=e)
+        a=empty((sx*w,0,ah));a.parent=e;cyl((0,0,-0.2),0.045,0.4,DARKM,parent=a);sph((0,0,-0.42),0.07,DARKM,parent=a);A.append(a)
+    return A
+def mkker(r,m=None,lim=True,fc=True):
+    m=m or KERM;e=empty((0,0,-90));obj('sph',(0,0,0.2+r),(r*0.85,r*0.7,r),m,parent=e);obj('sph',(0,0,0.2+0.22*r),(r*0.42,r*0.4,r*0.3),CREAM,parent=e)
+    if fc: face(e,-r*0.6,0.2+r*1.2,dx=r*0.34,r=r*0.24)
+    return dict(e=e,A=limbs(e,r*0.85,0.2+r) if lim else [])
+def mkpop(s,m=None,fc=False):
+    m=m or POPM;e=empty((0,0,-90))
+    for x,y,z,r in ((0,0,0.62,0.5),(0.42,0.02,0.86,0.36),(-0.4,0.05,0.9,0.38),(0.08,0.1,1.22,0.4),(-0.2,-0.06,0.36,0.33),(0.3,0.1,0.4,0.3)): sph((x*s,y*s,z*s),r*s,m,parent=e)
+    sph((0,0,0.14*s),0.2*s,KERM,parent=e);A=[]
+    if fc: face(e,-0.5*s,0.72*s,dx=0.17*s,r=0.12*s);A=limbs(e,0.52*s,0.62*s)
+    return dict(e=e,A=A)
+# kitchen stove + pot at x=0
+box((0,0,2.1),(4.4,3.6,0.2),DARKM);POT=cyl((0,0,2.85),1.6,0.9,mat('pot',(96,104,124)));cyl((0,0,3.31),1.48,0.04,OILM);box((2.3,0,3.12),(1.5,0.26,0.16),mat('pot',(96,104,124)))
+PZ=3.33
+FLM=[sph((0,0,-90),0.2,mat('flame',(255,150,40))) for k in range(10)]
+YOU=mkker(0.3);FRI=[mkker(0.2,lim=False) for k in range(8)];OLD=mkker(0.3,m=mat('oldk',(206,150,60)));box((0.1,-0.2,0.62),(0.04,0.06,0.42),DARKM,rot=(0,0.5,0),parent=OLD['e']);box((0.17,-0.2,0.5),(0.04,0.06,0.2),DARKM,rot=(0,-0.6,0),parent=OLD['e'])
+YP=mkpop(1.0,fc=True);POPS=[mkpop(0.42) for k in range(10)]
+STEAM=[sph((0,0,-90),0.12,WHITE) for k in range(8)]
+# plate + fork at x=7
+cyl((7,-0.3,2.04),1.2,0.08,WHITE);cyl((7,-0.3,2.09),0.9,0.02,mat('plate2',(236,240,246)))
+FORK=empty((0,0,-90));box((0,0,1.6),(0.14,0.08,2.4),SILV,parent=FORK);box((0,0,0.35),(0.5,0.08,0.14),SILV,parent=FORK)
+for sx in (-0.2,0,0.2): box((sx,0,0.05),(0.07,0.07,0.5),SILV,parent=FORK)
+# jar at x=-12
+JX=-12.0;GL=mat('glass',(206,232,244))
+box((JX,0.75,3.3),(2.4,0.08,2.6),GL);box((JX-1.2,0.4,3.3),(0.1,0.8,2.6),mat('glass2',(170,206,226)));box((JX+1.2,0.4,3.3),(0.1,0.8,2.6),mat('glass2',(170,206,226)));box((JX,0.4,2.05),(2.5,0.8,0.1),mat('glass2',(170,206,226)))
+import random as _r;_r.seed(4)
+for k in range(22): xx=JX-0.95+0.38*(k%6)+(0.19 if (k//6)%2 else 0);zz=2.3+0.36*(k//6);obj('sph',(xx,0.35,zz),(0.19,0.16,0.21),KERM,rot=(0,_r.uniform(-0.5,0.5),0))
+JLID=box((JX,0.4,-90),(2.8,1.0,0.3),REDM);DROP=[sph((0,0,-90),0.1,WATM) for k in range(6)]
+# cinema at x=30
+box((30,5.8,6),(30,0.3,14),mat('cwall',(120,34,44)));box((30,5.6,8.2),(6,0.1,1.6),mat('sign',(250,214,90)))
+for k in range(-6,7): sph((30+k*0.45,5.5,9.2),0.1,WHITE);sph((30+k*0.45,5.5,7.2),0.1,WHITE)
+box((30,0.5,1.0),(4.6,4.5,2.0),mat('ccount',(70,56,84)));box((30,-1.76,1.0),(4.6,0.04,0.5),mat('sign',(250,214,90)))
+def mkbuck(pm):
+    e=empty((0,0,-90));box((0,0,0.75),(1.3,1.3,1.5),WHITE,parent=e)
+    for sx in (-0.52,0.52): box((sx,-0.66,0.75),(0.22,0.02,1.5),REDM,parent=e)
+    qmark(e,(0,-0.68,0.72),1.3)
+    for k,(x,y,z) in enumerate(((-0.35,-0.3,1.4),(0.3,-0.32,1.42),(0,0.2,1.5),(-0.3,0.3,1.4),(0.35,0.25,1.38),(0,-0.1,1.62))):
+        p=mkpop(0.45,m=pm);p['e'].parent=e;p['e'].location=(x,y,z);p['e'].rotation_euler=(0,0,k*1.3)
+    return e
+BUK=mkbuck(POPM);BUK2=mkbuck(CARM)
+SELL=mkp((214,62,40));BUY=mkp((60,130,200))
+box((0.26,0,2.05),(0.02,0.4,0.36),WHITE,parent=SELL['r']);q=qmark(SELL['r'],(0.28,0,2.0),0.55);q.rotation_euler=(0,0,PI/2)
+TAG=empty((0,0,-90));box((0,0,0),(1.0,0.05,0.5),mat('tag',(250,214,90)),parent=TAG);box((-0.62,0,0.18),(0.3,0.03,0.03),DARKM,parent=TAG)
+COIN=[ycyl((0,0,-90),0.14,0.04,mat('coin',(250,200,60))) for k in range(8)]
+# cross-section studio at y=-60
+CY=-60.0;KZ=4.5;KX=-0.2
+BGM=mat('cbg',(44,54,86));box((0,CY+0.8,4),(20,0.1,16),BGM);box((0,CY,-0.3),(80,40,0.1),mat('cfloor',(60,70,100)))
+HULL=ycyl((KX,CY,KZ),1.8,0.3,mat('hull',(214,130,30)));STAR=ycyl((KX,CY-0.06,KZ),1.52,0.3,mat('starch',(252,228,150)));WAT=sph((KX,CY-0.3,KZ),0.42,WATM)
+VAP=[sph((0,0,-90),0.13,WHITE) for k in range(14)]
+LOCK=empty((0,0,-90));box((0,0,0),(0.56,0.16,0.44),mat('gold',(240,196,60)),parent=LOCK);box((-0.17,0,0.36),(0.08,0.1,0.34),DARKM,parent=LOCK);box((0.17,0,0.36),(0.08,0.1,0.34),DARKM,parent=LOCK);box((0,0,0.54),(0.42,0.1,0.08),DARKM,parent=LOCK)
+box((2.05,CY-0.2,KZ),(0.26,0.08,3.2),WHITE);THF=box((2.05,CY-0.26,KZ),(0.16,0.06,3.0),REDM);sph((2.05,CY-0.26,KZ-1.75),0.26,REDM)
+ARW=[box((0,0,-90),(0.5,0.08,0.12),REDM) for k in range(6)]

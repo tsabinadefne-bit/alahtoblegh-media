@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+<g transform="translate(40,38.4) scale(0.72)">
+<path d="M22 42 C22 14 78 14 78 42 C78 62 50 64 50 88" fill="none" stroke="#FF7A45" stroke-width="16" stroke-linecap="round"/>
+<circle cx="50" cy="120" r="10" fill="#FF7A45"/>
+</g>
+<text x="130" y="132" font-family="Poppins" font-weight="700" font-size="118" fill="#F4F1EA" textLength="700" lengthAdjust="spacing">LAHLOKEN</text>
+</svg>

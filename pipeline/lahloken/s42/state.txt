@@ -1,0 +1,97 @@
+CUTS=[0,7.85,15.4,19.8,23.7,32.35,39.9,46.65,49.9,54.5]
+def orb(az,dist,h,tg):
+    a=math.radians(az);look((tg[0]+dist*math.sin(a),tg[1]-dist*math.cos(a),tg[2]+h),tg,35)
+def mix(a,b,k): return tuple(x+(y-x)*k for x,y in zip(a,b))
+def rampz(xr): return 0 if xr<0 else (2.4*xr/7 if xr<7 else 2.4)
+def veh(e,W,x,y,z,pitch=0.0,r=0.42,jz=0.0):
+    e.location=(x,y,z+jz);e.rotation_euler=(0,pitch,0)
+    for w in W: w.rotation_euler=(0,x/r,0)
+def seat(p,e,dx=-0.42,dz=-0.22,arms=(-1.25,-1.25),lean=0.0):
+    p['r'].parent=e;pose(p,dx,0,dz,arms=arms,lean=lean)
+def lights(green): LR[0].hide_render=green;LR[1].hide_render=not green;LG[0].hide_render=not green;LG[1].hide_render=green
+
+def far(*objs):
+    for o in objs: o.location=(0,0,-90)
+def smoke(t,x,y,z,n=6,dark=False,rate=0.5):
+    for k,o in enumerate(SMK[:n]):
+        ph=(t*rate+k/n)%1;o.location=(x-1.6*ph,y+0.15*math.sin(k*2.1),z+1.3*ph+0.2*math.sin(ph*7+k));r=0.12+0.2*ph;o.scale=(r,r,r)
+def eng(t,inj=False,temp=0.0,rate=0.0,mist=0.0,fire=0.0,oilk=0.0,flow=True):
+    th=t*rate;pz=EZ+2.75+0.6*math.cos(th);PIS.location=(CX,CY,pz);CRK.rotation_euler=(0,-th,0);CSH.rotation_euler=(0,-th*0.5,0)
+    ROD.location=(CX+0.15*math.sin(th),CY+0.05,(pz-0.3+EZ+0.95+0.3*math.cos(th))/2);ROD.rotation_euler=(0,0.12*math.sin(th),0)
+    c=mix((0.42,0.6,0.88),(0.95,0.55,0.35),temp);TEMPM.diffuse_color=(c[0],c[1],c[2],1)
+    for j,o in enumerate(FUEL):
+        if not flow: o.location=(0,0,-90);continue
+        ph=(t*0.35+j/12)%1;x=CX-2.35+2.0*ph if ph<0.75 else CX-0.85+0.9*(ph-0.75)/0.25;big=1-mist
+        z=EZ+3.8+(0.1*math.sin(j*2.3)*mist)-0.1*big*(1 if j%2 else 0)-(0.5*(ph-0.75)/0.25 if ph>=0.75 else 0)
+        if big>0.5 and j%3==0: x=CX-1.2+0.03*math.sin(t*3+j);z=EZ+3.68
+        r=0.06+0.1*big;o.location=(x,CY-0.1,z);o.scale=(r,r,r)
+    if fire>0 and math.cos(th)>0.55: s=0.25+0.4*fire*(0.6+0.4*math.sin(t*37));FIRE.location=(CX,CY-0.05,EZ+4.0);FIRE.scale=(s*1.6,s*0.6,s*0.7)
+    else: FIRE.location=(0,0,-90)
+    CARB.location=(0,0,-90) if inj else (CX-1.75,CY,EZ+4.5)
+    if inj:
+        INJ.location=(CX-1.25,CY-0.1,EZ+4.35);ECU.location=(CX-1.95,CY-0.42,EZ+1.6);SEN.location=(CX+1.25,CY-0.45,EZ+3.2)
+        WIRE[0].location=(CX-1.95,CY-0.42,EZ+3.0);WIRE[0].scale=(0.05,0.05,2.1);WIRE[1].location=(CX-0.1,CY-0.45,EZ+1.6);WIRE[1].scale=(2.7,0.05,0.05);WIRE[2].location=(CX+1.25,CY-0.45,EZ+2.35);WIRE[2].scale=(0.05,0.05,1.5)
+    else: far(INJ,ECU,SEN,*WIRE)
+    for j,o in enumerate(OIL):
+        s=(j/12+t*0.22)%1
+        if s<oilk*0.999 and rate>0:
+            if s<0.78: o.location=(CX+1.95,CY-0.3,EZ+0.5+4.9*s/0.78)
+            else: o.location=(CX+1.95-1.9*(s-0.78)/0.22,CY-0.3,EZ+5.4)
+        else: o.location=(0,0,-90)
+    CAMOIL.hide_render=not (oilk>0.93)
+def state(t):
+    i=max(j for j in range(len(CUTS)-1) if CUTS[j]<=t);lt=t-CUTS[i];u=lt/(CUTS[i+1]-CUTS[i])
+    L=[]
+    for p in (YOU,PASS,RID,BPK): p['r'].parent=None;gone(p)
+    far(SC,BC,MB,CUP,*GEAR,*SMK,*BILL)
+    lights(False);studio=False
+    YD=(0.6,1.4);BP=(-1.4,1.8)
+    def yard(arms=(-0.9,-0.9),idle=True,jz=0.015):
+        veh(MB,MBW,YD[0],YD[1],0,r=0.45,jz=jz*math.sin(t*40) if idle else 0);pose(BPK,BP[0],BP[1],0,arms=arms)
+        if idle: smoke(t,YD[0]-1.0,YD[1],0.5)
+    if i==0:
+        yard(arms=(-1.5,-0.9) if lt<3.3 else ((-2.7+0.3*math.sin(lt*12),0.1) if lt>5.6 else (-0.9,-0.9)))
+        if lt>3.5: x=-11+11*(lt-3.5);veh(SC,SCW,x,-0.8,0);seat(YOU,SC)
+        orb(6,9.8,1.3,(-0.3,1.0,2.0))
+        L=[('Bapak',(BP[0],BP[1],4.0),(60,60,90),sm(lt,1.0,1.3)*(1-sm(lt,3.2,3.5))),('Tetangga',(-11+11*(max(lt,3.5)-3.5),-0.8,3.7),(40,150,150),sm(lt,3.7,3.9)*(1-sm(lt,5.2,5.5)))]
+    elif i==1:
+        if lt<2.3: yard();orb(6,9.8,1.3,(-0.3,1.0,2.0))
+        else:
+            studio=True;eng(t,temp=0.0,rate=3.0,mist=0.0,fire=0.25);orb(0,8.6,0,(CX,CY,3.9))
+            L=[('Karburator',(CX-1.75,CY-0.4,EZ+5.5),(160,110,30),sm(lt,2.6,2.9)),('Mesin dingin',(CX+0.9,CY-0.5,EZ+1.9),(20,96,214),sm(lt,4.3,4.6)),('Menggumpal',(CX-1.3,CY-0.5,EZ+3.1),(214,62,40),sm(lt,6.0,6.3))]
+    elif i==2:
+        stop=3.0
+        x=-4+4.2*min(lt,1.9)+(1.2*(min(lt,stop)-1.9) if lt>1.9 else 0);cough=1.9<lt<stop
+        veh(MB,MBW,x,-0.6,0,r=0.45,jz=0.05*math.sin(t*30) if cough else 0);seat(BPK,MB,dx=-0.35,dz=-0.25,lean=0.25*math.sin(t*20) if cough else 0)
+        if lt>1.9: smoke(t,x-1.0,-0.6,0.5,n=8,rate=0.9 if cough else 0.25)
+        orb(8,9.5,1.3,(x+0.4,0,2.0))
+        L=[('Uhuk! Uhuk!',(x,-0.6,3.8),(214,62,40),sm(lt,1.9,2.0)*(1-sm(lt,2.9,3.0))),('Mati.',(x,-0.6,3.8),(60,60,90),sm(lt,3.1,3.3))]
+    elif i==3:
+        studio=True;k=sm(lt,0.5,3.3);eng(t,temp=k,rate=6.0,mist=k,fire=0.3+0.7*k);orb(0,8.6,0,(CX,CY,3.9))
+        L=[('Hangat',(CX+0.9,CY-0.5,EZ+1.9),(214,120,30),sm(lt,2.6,2.9))]
+    elif i==4:
+        if lt<1.9: x=-7+3.9*min(lt,1.6);veh(SC,SCW,x,-0.6,0);seat(YOU,SC);orb(8,9.0,1.2,(x+0.4,0,1.9));L=[('Injeksi',(x,-0.6,3.7),(40,150,150),sm(lt,0.7,1.0))]
+        else:
+            on=lt>=6.9;studio=True;eng(t,inj=True,temp=0.0,rate=6.0 if on else 0.0,mist=1.0,fire=1.0 if on else 0,flow=lt>4.2);orb(0,8.6,0,(CX,CY,3.9))
+            L=[('Sensor suhu',(CX+1.5,CY-0.6,EZ+3.9),(160,120,10),sm(lt,2.3,2.6)),('Komputer',(CX-1.9,CY-0.6,EZ+0.9),(30,140,90),sm(lt,4.2,4.5)),('Injektor',(CX-1.3,CY-0.5,EZ+5.3),(214,62,40),sm(lt,5.2,5.5))]
+    elif i==5:
+        fast=lt>=3.8;studio=True;eng(t,inj=True,temp=0.0,rate=15.0 if fast else 0.0,mist=1.0,fire=1.0 if fast else 0,flow=fast)
+        sh=0.03*math.sin(t*50) if fast else 0;orb(0,8.6,0,(CX+sh,CY,3.9))
+        L=[('Oli',(CX,CY-0.5,EZ+0.95),(180,120,10),sm(lt,1.6,1.9)),('Belum ada oli!',(CX,CY-0.5,EZ+5.9),(214,62,40),sm(lt,5.4,5.6)*(0.6+0.4*math.sin(t*14)))]
+    elif i==6:
+        studio=True;k=sm(lt,2.9,5.4);eng(t,inj=True,temp=0.5*k,rate=5.0,mist=1.0,fire=0.8,oilk=k);orb(0,8.6,0,(CX,CY,3.9))
+        L=[('Oli naik',(CX+1.6,CY-0.6,EZ+2.6),(180,120,10),sm(lt,4.4,4.7))]
+    elif i==7:
+        yard(arms=(-0.9,-2.2));CUP.location=(BP[0]+0.55,BP[1]+0.2,2.95)
+        for k,o in enumerate(BILL): ph=(t*0.6+k/8)%1;o.location=(YD[0]-1.0-2.2*ph,YD[1]-0.2+0.3*math.sin(k),0.6+2.6*ph);o.rotation_euler=(ph*5+k,ph*3,k)
+        orb(6,9.8,1.3,(-0.6,1.0,2.0))
+    else:
+        yard(arms=(-0.9,-0.9));veh(SC,SCW,2.9,-1.2,0);seat(YOU,SC);orb(8-4*u,11.2-0.8*u,1.3,(0.75,0.3,2.0))
+        L=[('Tim panaskan',(BP[0],BP[1],4.1),(214,120,30),sm(lt,1.2,1.5)),('Tim langsung jalan',(2.9,-1.2,3.7),(40,150,150),sm(lt,2.8,3.1))]
+    if not studio: eng(0.0,flow=False)
+    bpy.data.worlds['w'].color=(0.12,0.15,0.26) if studio else (0.55,0.78,1.0)
+    sc.view_layers[0].update();labs=[]
+    for txt,p_,col,al in L:
+        if al>0.02:
+            v=world_to_camera_view(sc,CAM,Vector(p_));labs.append([txt,v.x,1-v.y,list(col),al])
+    return i,labs
