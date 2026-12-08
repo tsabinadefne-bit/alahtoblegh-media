@@ -1,0 +1,65 @@
+{
+ "slug": "mahakam-ulu",
+ "city": "MAHAKAM ULU",
+ "subtitle": "KALIMANTAN TIMUR",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "law",
+  "split",
+  "capital",
+  "klotok",
+  "sasirangan",
+  "dayak"
+ ],
+ "facts": [
+  "Kabupaten termuda di Kalimantan Timur, dibentuk lewat UU Nomor 2 Tahun 2013, mekar dari Kutai Barat!",
+  "Satu-satunya kabupaten di Kalimantan Timur yang berbatasan darat dengan Sarawak, Malaysia!",
+  "Ibu kotanya Ujoh Bilang, di Kecamatan Long Bagun!",
+  "Transportasi utamanya masih lewat Sungai Mahakam, naik kapal atau speedboat!",
+  "Punya batik khas, perpaduan motif Dayak Bahau, Aoheng, Kenyah, dan Kayan!"
+ ],
+ "ending": "Pernah ke Mahakam Ulu? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] MAHAKAM ULU! Kalimantan Timur! Ini lima faktanya! [proudly] Yang pertama — kabupaten termuda di Kalimantan Timur, dibentuk lewat Undang-Undang Nomor 2 Tahun 2013, mekar dari Kutai Barat! [surprised] Yang kedua: satu-satunya kabupaten di Kalimantan Timur yang berbatasan darat dengan Sarawak, Malaysia! [curious] Yang ketiga — ibu kotanya Ujoh Bilang, di Kecamatan Long Bagun! Yang keempat: transportasi utamanya masih lewat Sungai Mahakam, naik kapal atau speedboat! [happy] Dan yang kelima: punya batik khas, perpaduan motif Dayak Bahau, Aoheng, Kenyah, dan Kayan! [warmly] Pernah ke Mahakam Ulu? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "text": "No. 2 / 2013"
+  },
+  {
+   "a": "INDONESIA",
+   "b": "MALAYSIA"
+  },
+  {
+   "name": "UJOH BILANG"
+  },
+  {
+   "text": "SUNGAI MAHAKAM"
+  },
+  {
+   "text": "BATIK MAHULU"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#7A3B12",
+  "bg2": "#F6C28B",
+  "card": "#FFF4E6",
+  "ink": "#2E1608",
+  "accent": "#2E8B57"
+ },
+ "style": {
+  "sky": "sunset",
+  "cap": "bubble",
+  "title": "bounce",
+  "tfont": "archivo",
+  "bfont": "poppins",
+  "trans": [
+   "tear",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 9
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/ksfEVYzU9x4zILGLQwso/TMWAEzyZqN9yzl8lzTEg/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=szKkpwQmzHzTxKkbkFBadcq-TUA="
+}

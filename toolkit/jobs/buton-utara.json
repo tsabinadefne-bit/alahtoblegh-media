@@ -1,0 +1,55 @@
+{
+ "slug": "buton-utara",
+ "city": "BUTON UTARA",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 3,
+ "title_scene": "mountain",
+ "scenes": [
+  "law",
+  "capital",
+  "chat2",
+  "sign",
+  "area",
+  "chat"
+ ],
+ "facts": [
+  "Kabupaten ini dimekarkan dari Kabupaten Buton lewat UU Nomor 14 Tahun 2007!",
+  "Ibu kotanya di Buranga, Kecamatan Bonegunu.",
+  "Soal ibu kota sempat ramai: ada aspirasi pindah ke Ereke, tapi Kemendagri menegaskan tetap Buranga.",
+  "Mottonya: Lipu Tinadeakono Sara.",
+  "Luasnya sekitar 1.923 kilometer persegi!"
+ ],
+ "ending": "Pernah ke Buton Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] BUTON UTARA! Sulawesi Tenggara! Ada lima fakta, simak! [curious] Yang pertama — kabupaten ini dimekarkan dari Kabupaten Buton lewat Undang-Undang Nomor 14 Tahun 2007! [proudly] Yang kedua: ibu kotanya di Buranga, Kecamatan Bonegunu! [surprised] Yang ketiga — soal ibu kota sempat ramai: ada aspirasi pindah ke Ereke, tapi Kemendagri menegaskan tetap Buranga sesuai undang-undang! Yang keempat: mottonya Lipu Tinadeakono Sara. [happy] Dan yang kelima: luasnya sekitar 1.923 kilometer persegi! [warmly] Pernah ke Buton Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/Ch1xA7uczZLk2mjhJgPB/DiWC0QqAlHVPnkvx9ng7/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=83v1Mvr3gcQHs2eDa7KFV1xaGWk=",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "bounce",
+  "tfont": "archivo",
+  "bfont": "poppins",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "No. 14 / 2007"
+  },
+  {
+   "name": "BURANGA"
+  },
+  {
+   "text": "EREKE ATAU BURANGA?"
+  },
+  {
+   "text": "LIPU TINADEAKONO SARA"
+  },
+  {
+   "text": "1.923 km²"
+  },
+  {}
+ ]
+}

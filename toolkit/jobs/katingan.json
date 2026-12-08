@@ -1,0 +1,67 @@
+{
+ "slug": "katingan",
+ "city": "KATINGAN",
+ "subtitle": "KALIMANTAN TENGAH",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "food",
+  "perisai",
+  "calendar",
+  "area",
+  "klotok"
+ ],
+ "facts": [
+  "Ibu kotanya Kasongan, di tepi Sungai Katingan!",
+  "Ikon kotanya Bundaran Durian di Kasongan!",
+  "Mottonya Penyang Hinje Simpei, artinya hidup rukun dan damai untuk sejahtera bersama!",
+  "Katingan dibentuk tahun 2002, mekar dari Kotawaringin Timur!",
+  "Luasnya sekitar 17.500 kilometer persegi!"
+ ],
+ "ending": "Pernah ke Katingan? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] KATINGAN! Kalimantan Tengah! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Kasongan, di tepi Sungai Katingan! [proudly] Yang kedua: ikon kotanya Bundaran Durian di Kasongan! [surprised] Yang ketiga — mottonya Penyang Hinje Simpei, artinya hidup rukun dan damai untuk sejahtera bersama! Yang keempat: Katingan dibentuk tahun 2002, mekar dari Kotawaringin Timur! [happy] Dan yang kelima: luasnya sekitar 17.500 kilometer persegi! [warmly] Pernah ke Katingan? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "KASONGAN"
+  },
+  {},
+  {
+   "text": "PENYANG HINJE SIMPEI"
+  },
+  {
+   "day": "2002",
+   "month": "",
+   "year": null
+  },
+  {
+   "text": "± 17.500 km²"
+  },
+  {
+   "text": "SUNGAI KATINGAN"
+  }
+ ],
+ "palette": {
+  "bg1": "#2B2024",
+  "bg2": "#E9A23B",
+  "card": "#FFF1D0",
+  "ink": "#1A1214",
+  "accent": "#C8102E"
+ },
+ "emoji": "🍈",
+ "style": {
+  "sky": "sunset",
+  "cap": "sticky",
+  "title": "bounce",
+  "tfont": "archivo",
+  "bfont": "poppins",
+  "trans": [
+   "iris",
+   "tear"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 29
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/ICjyhn63fgd8EoPXa8au/HSAtlBZlBZ1woK0GUo6h/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=cZf-THSreZdpMgThclTwhcOKGo4="
+}

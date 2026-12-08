@@ -1,0 +1,25 @@
+{
+ "slug": "bulukumba",
+ "city": "BULUKUMBA",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 5,
+ "title_scene": "sea",
+ "scenes": [
+  "sea",
+  "beach",
+  "city",
+  "palace",
+  "island",
+  "chat"
+ ],
+ "facts": [
+  "Julukannya Butta Panrita Lopi: tanah para ahli pembuat perahu, kampungnya kapal pinisi!",
+  "Pantai Tanjung Bira dulunya bernama Pantai Kapongkolang.",
+  "Bulukumba punya 10 kecamatan.",
+  "Hari jadinya diperingati setiap 4 Februari.",
+  "Ibu kotanya ada di kota Bulukumba sendiri."
+ ],
+ "ending": "Pernah ke Bulukumba? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] BULUKUMBA! Sulawesi Selatan! Ini lima faktanya! [proudly] Fakta satu — julukannya Butta Panrita Lopi… tanah para ahli pembuat perahu! Kampungnya kapal PINISI! [curious] Fakta dua: Pantai Tanjung Bira yang terkenal itu… dulunya bernama Pantai Kapongkolang! Fakta tiga: Bulukumba punya 10 kecamatan. Fakta empat: hari jadinya diperingati setiap 4 Februari. [happy] Fakta lima: ibu kotanya ada di kota Bulukumba sendiri! [warmly] Pernah ke Bulukumba? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/IEpSQFeAmcILI5jIRPE5/V323p3ITXpn3yVQsfRa2/content.mp3?Expires=1796529600&KeyName=assets-cdn-key-1&Signature=mIqgGRCu8NF2AlwAjJLV2yONaIQ="
+}

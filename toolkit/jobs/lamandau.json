@@ -1,0 +1,69 @@
+{
+ "slug": "lamandau",
+ "city": "LAMANDAU",
+ "subtitle": "KALIMANTAN TENGAH",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "perisai",
+  "calendar",
+  "area",
+  "districts",
+  "rainforest"
+ ],
+ "facts": [
+  "Ibu kotanya Nanga Bulik!",
+  "Mottonya Bahaum Bakuba, artinya selalu bermusyawarah dan bermufakat!",
+  "Lamandau diresmikan 4 Agustus 2002, mekar dari Kotawaringin Barat!",
+  "Luasnya sekitar 6.414 kilometer persegi!",
+  "Wilayahnya terdiri dari 8 kecamatan, 3 kelurahan, dan 85 desa!"
+ ],
+ "ending": "Pernah ke Lamandau? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] LAMANDAU! Kalimantan Tengah! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Nanga Bulik! [proudly] Yang kedua: mottonya Bahaum Bakuba, artinya selalu bermusyawarah dan bermufakat! [surprised] Yang ketiga — Lamandau diresmikan 4 Agustus 2002, mekar dari Kotawaringin Barat! Yang keempat: luasnya sekitar 6.414 kilometer persegi! [happy] Dan yang kelima: wilayahnya terdiri dari 8 kecamatan, 3 kelurahan, dan 85 desa! [warmly] Pernah ke Lamandau? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "NANGA BULIK"
+  },
+  {
+   "text": "BAHAUM BAKUBA"
+  },
+  {
+   "day": "4",
+   "month": "AGU",
+   "year": "2002"
+  },
+  {
+   "text": "± 6.414 km²"
+  },
+  {
+   "num": "8"
+  },
+  {
+   "text": "LAMANDAU"
+  }
+ ],
+ "palette": {
+  "bg1": "#5B2A6E",
+  "bg2": "#E7B8E0",
+  "card": "#FFF0F6",
+  "ink": "#2A1230",
+  "accent": "#F5B700"
+ },
+ "emoji": "🤝",
+ "style": {
+  "sky": "sunset",
+  "cap": "postcard",
+  "title": "bounce",
+  "tfont": "titan",
+  "bfont": "fredoka",
+  "trans": [
+   "zoom",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 32
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/qVIBv49ePX9zNrdZ482j/DnkVXVBfFXuTR8NWKn0w/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=t9poFezpLjPMK4adTGL6ZFqjFMA="
+}

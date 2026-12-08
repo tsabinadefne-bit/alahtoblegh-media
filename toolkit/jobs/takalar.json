@@ -1,0 +1,56 @@
+{
+ "city": "TAKALAR",
+ "palette_idx": 2,
+ "title_scene": "beach",
+ "scenes": [
+  "split",
+  "capital",
+  "districts",
+  "city",
+  "calendar",
+  "chat"
+ ],
+ "facts": [
+  "Wilayah Takalar hampir terbelah dua, karena sebagian Kabupaten Gowa nyaris menyentuh pantainya!",
+  "Ibu kotanya ada di Kecamatan Pattallassang.",
+  "Takalar punya 12 kecamatan, termasuk Kecamatan Kepulauan Tanakeke.",
+  "Takalar bagian dari kawasan metropolitan Mamminasata, bareng Makassar, Maros, dan Gowa.",
+  "Kabupaten ini dibentuk tanggal 4 Juli 1959."
+ ],
+ "ending": "Pernah ke Takalar? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] TAKALAR! Sulawesi Selatan! Lima fakta, gas! [surprised] Fakta satu — wilayah Takalar hampir TERBELAH DUA… karena sebagian Kabupaten Gowa nyaris menyentuh pantainya! [curious] Fakta dua: ibu kotanya ada di Kecamatan Pattallassang. Fakta tiga: Takalar punya 12 kecamatan… termasuk Kecamatan Kepulauan Tanakeke! [happy] Fakta empat: Takalar bagian dari kawasan metropolitan Mamminasata, bareng Makassar, Maros, dan Gowa. Fakta lima: kabupaten ini dibentuk tanggal 4 Juli 1959. [warmly] Pernah ke Takalar? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/KhDSOH6vQeGvlcGmzFAb/8uNLeGa6pAWr7eV6vehW/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=4LOYVg-1sdrjI5geBrrr6CtWkbo=",
+ "slug": "takalar",
+ "subtitle": "SULAWESI SELATAN",
+ "style": {
+  "sky": "dawn",
+  "cap": "strip",
+  "title": "stamp",
+  "tfont": "lilita",
+  "bfont": "fredoka",
+  "trans": [
+   "tear",
+   "zoom"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "a": "TAKALAR",
+   "b": "GOWA"
+  },
+  {
+   "name": "PATTALLASSANG"
+  },
+  {
+   "num": "12"
+  },
+  {},
+  {
+   "day": "4",
+   "month": "JULI",
+   "year": "1959"
+  },
+  {}
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "kayong-utara",
+ "city": "KAYONG UTARA",
+ "subtitle": "KALIMANTAN BARAT",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "map",
+  "orangutan",
+  "islands",
+  "beach",
+  "klotok"
+ ],
+ "facts": [
+  "Ibu kotanya Sukadana!",
+  "Kayong Utara mekar dari wilayah utara Kabupaten Ketapang!",
+  "Di sini ada Taman Nasional Gunung Palung, rumah orangutan!",
+  "Ada Kepulauan Karimata, gugusan pulau di Selat Karimata!",
+  "Tahun 2016, puncak Sail Selat Karimata digelar di Pantai Pulau Datok, Sukadana!"
+ ],
+ "ending": "Pernah ke Kayong Utara? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] KAYONG UTARA! Kalimantan Barat! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Sukadana! [proudly] Yang kedua: Kayong Utara mekar dari wilayah utara Kabupaten Ketapang! [surprised] Yang ketiga — di sini ada Taman Nasional Gunung Palung, rumah orangutan! Yang keempat: ada Kepulauan Karimata, gugusan pulau di Selat Karimata! [happy] Dan yang kelima: Tahun 2016, puncak Sail Selat Karimata digelar di Pantai Pulau Datok, Sukadana! [warmly] Pernah ke Kayong Utara? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "SUKADANA"
+  },
+  {},
+  {},
+  {},
+  {},
+  {
+   "text": "SELAT KARIMATA"
+  }
+ ],
+ "palette": {
+  "bg1": "#7A3B12",
+  "bg2": "#F6C28B",
+  "card": "#FFF4E6",
+  "ink": "#2E1608",
+  "accent": "#2E8B57"
+ },
+ "emoji": "🏝️",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "bounce",
+  "tfont": "titan",
+  "bfont": "patrick",
+  "trans": [
+   "slide",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 39
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/LVamnta1yquKZ6uqOcWm/96qaHYMJJr1ZoN1gAHXv/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=NboCgZ24dO1r8wn4lgfS2H_eiUc="
+}

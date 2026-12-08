@@ -1,0 +1,54 @@
+{
+ "city": "LUWU TIMUR",
+ "palette_idx": 7,
+ "title_scene": "lake",
+ "scenes": [
+  "depth",
+  "depth",
+  "lake",
+  "islands",
+  "capital",
+  "chat"
+ ],
+ "facts": [
+  "Di sini ada Danau Matano: danau terdalam di Asia Tenggara!",
+  "Kedalamannya sekitar 590 meter, 40 meter lebih dalam dari Danau Toba.",
+  "Danau Matano adalah danau tektonik purba yang umurnya jutaan tahun.",
+  "Matano bagian dari Kompleks Danau Malili: Matano, Mahalona, Towuti, Lantoa, dan Masapi.",
+  "Ibu kota kabupatennya ada di Malili."
+ ],
+ "ending": "Pernah ke Luwu Timur? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] LUWU TIMUR! Sulawesi Selatan! Lima fakta, siap? [surprised] Fakta satu — di sini ada Danau Matano… danau TERDALAM di Asia Tenggara! Fakta dua: kedalamannya sekitar 590 meter… 40 meter lebih dalam dari Danau Toba! [curious] Fakta tiga: Danau Matano adalah danau tektonik purba… umurnya jutaan tahun! Fakta empat: Matano bagian dari Kompleks Danau Malili, kumpulan lima danau — Matano, Mahalona, Towuti, Lantoa, dan Masapi! [happy] Fakta lima: ibu kota kabupatennya ada di Malili! [warmly] Pernah ke Luwu Timur? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/uEHD9VikDwkew9VMwH4w/cAWX0mUYZ9xB4i2B3ti0/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=IJWMk8ATGNV65eukEFDZwA9I2_4=",
+ "slug": "luwu-timur",
+ "subtitle": "SULAWESI SELATAN",
+ "style": {
+  "sky": "day",
+  "cap": "postcard",
+  "title": "hang",
+  "tfont": "bungee",
+  "bfont": "baloo",
+  "trans": [
+   "iris",
+   "flip",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "TERDALAM"
+  },
+  {
+   "text": "590 m"
+  },
+  {},
+  {
+   "num": "5 DANAU"
+  },
+  {
+   "name": "MALILI"
+  },
+  {}
+ ]
+}

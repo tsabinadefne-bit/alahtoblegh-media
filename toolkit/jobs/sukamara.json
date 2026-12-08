@@ -1,0 +1,67 @@
+{
+ "slug": "sukamara",
+ "city": "SUKAMARA",
+ "subtitle": "KALIMANTAN TENGAH",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "perisai",
+  "calendar",
+  "area",
+  "districts",
+  "mosque"
+ ],
+ "facts": [
+  "Ibu kotanya Sukamara, yang dijuluki Kota Permata!",
+  "Mottonya Gawi Barinjam, artinya gotong royong untuk tujuan mulia!",
+  "Sukamara mekar dari Kotawaringin Barat lewat UU Nomor 5 Tahun 2002!",
+  "Luas wilayahnya sekitar 3.827 kilometer persegi!",
+  "Wilayahnya terdiri dari 5 kecamatan dan 32 desa!"
+ ],
+ "ending": "Pernah ke Sukamara? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] SUKAMARA! Kalimantan Tengah! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Sukamara, yang dijuluki Kota Permata! [proudly] Yang kedua: mottonya Gawi Barinjam, artinya gotong royong untuk tujuan mulia! [surprised] Yang ketiga — Sukamara mekar dari Kotawaringin Barat lewat UU Nomor 5 Tahun 2002! Yang keempat: luas wilayahnya sekitar 3.827 kilometer persegi! [happy] Dan yang kelima: wilayahnya terdiri dari 5 kecamatan dan 32 desa! [warmly] Pernah ke Sukamara? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "SUKAMARA"
+  },
+  {
+   "text": "GAWI BARINJAM"
+  },
+  {
+   "day": "2002",
+   "month": "",
+   "year": null
+  },
+  {
+   "text": "± 3.827 km²"
+  },
+  {
+   "num": "5"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#2B2024",
+  "bg2": "#E9A23B",
+  "card": "#FFF1D0",
+  "ink": "#1A1214",
+  "accent": "#C8102E"
+ },
+ "emoji": "💎",
+ "style": {
+  "sky": "day",
+  "cap": "strip",
+  "title": "bounce",
+  "tfont": "luckiest",
+  "bfont": "fredoka",
+  "trans": [
+   "tear",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 35
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/HzgTC69Kg9fGWlomfOJ2/ooh13v4kEbkW1KZ4CoJs/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=NpHp12z5-7dHwmwZkHuxzH4YDc0="
+}

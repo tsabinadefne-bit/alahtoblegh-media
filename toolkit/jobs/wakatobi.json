@@ -1,0 +1,54 @@
+{
+ "city": "WAKATOBI",
+ "palette_idx": 1,
+ "title_scene": "reef",
+ "scenes": [
+  "chat2",
+  "sign",
+  "reef",
+  "award",
+  "islands",
+  "chat"
+ ],
+ "facts": [
+  "Wakatobi itu singkatan: Wangi-wangi, Kaledupa, Tomia, dan Binongko!",
+  "Dulu kepulauan ini dikenal dengan nama Kepulauan Tukang Besi.",
+  "Perairannya punya sekitar 750 dari 850 spesies koral di dunia.",
+  "Sejak 2012, Wakatobi masuk jaringan Cagar Biosfer Dunia UNESCO.",
+  "Kabupaten ini terdiri dari sekitar 150 pulau, dengan ibu kota di Wangi-Wangi."
+ ],
+ "ending": "Pernah ke Wakatobi? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] WAKATOBI! Sulawesi Tenggara! Lima fakta, siap? [curious] Yang pertama — Wakatobi itu singkatan! WAngi-wangi, KAledupa, TOmia, dan BInongko! Yang kedua: dulu kepulauan ini dikenal dengan nama… Kepulauan Tukang Besi! [surprised] Yang ketiga — perairannya punya sekitar 750 dari 850 spesies koral di dunia! Yang keempat: sejak 2012, Wakatobi masuk jaringan Cagar Biosfer Dunia UNESCO. [happy] Dan yang kelima: kabupaten ini terdiri dari sekitar 150 pulau, dengan ibu kota di Wangi-Wangi! [warmly] Pernah ke Wakatobi? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/YOUUWy9SlAeOV81k8Qam/K8XSofj05hZaWXRJatQi/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=51Mw9lTfkEboGF9Twd1-MznRQJM=",
+ "slug": "wakatobi",
+ "subtitle": "SULAWESI TENGGARA",
+ "style": {
+  "sky": "dawn",
+  "cap": "strip",
+  "title": "bounce",
+  "tfont": "lilita",
+  "bfont": "baloo",
+  "trans": [
+   "iris",
+   "flip",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "WA-KA-TO-BI"
+  },
+  {
+   "text": "TUKANG BESI"
+  },
+  {},
+  {
+   "text": "UNESCO 2012"
+  },
+  {
+   "num": "150 PULAU"
+  },
+  {}
+ ]
+}

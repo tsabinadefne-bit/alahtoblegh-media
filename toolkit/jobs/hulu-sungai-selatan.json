@@ -1,0 +1,61 @@
+{
+ "slug": "hulu-sungai-selatan",
+ "city": "HULU SUNGAI SELATAN",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "food",
+  "food",
+  "klotok",
+  "calendar",
+  "mountain",
+  "enggang"
+ ],
+ "facts": [
+  "Ibu kotanya Kandangan, yang dikenal sebagai Kota Dodol!",
+  "Ketupat Kandangan berasal dari sini, sampai dibangun tugu ketupatnya!",
+  "Di Loksado kamu bisa bamboo rafting alias balanting paring di Sungai Amandit!",
+  "Di sini, 17 Mei 1949, Hassan Basry memproklamasikan Kalimantan Selatan sebagai bagian dari Republik Indonesia!",
+  "Loksado berada di kawasan Pegunungan Meratus!"
+ ],
+ "ending": "Pernah ke Hulu Sungai Selatan? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] HULU SUNGAI SELATAN! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Kandangan, yang dikenal sebagai Kota Dodol! [proudly] Yang kedua: ketupat Kandangan berasal dari sini, sampai dibangun tugu ketupatnya! [surprised] Yang ketiga — di Loksado kamu bisa bamboo rafting alias balanting paring di Sungai Amandit! Yang keempat: di sini, 17 Mei 1949, Hassan Basry memproklamasikan Kalimantan Selatan sebagai bagian dari Republik Indonesia! [happy] Dan yang kelima: loksado berada di kawasan Pegunungan Meratus! [warmly] Pernah ke Hulu Sungai Selatan? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {},
+  {},
+  {
+   "text": "BALANTING PARING"
+  },
+  {
+   "day": "17",
+   "month": "MEI",
+   "year": "1949"
+  },
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#7A3B12",
+  "bg2": "#F6C28B",
+  "card": "#FFF4E6",
+  "ink": "#2E1608",
+  "accent": "#2E8B57"
+ },
+ "emoji": "🍙",
+ "style": {
+  "sky": "day",
+  "cap": "strip",
+  "title": "hang",
+  "tfont": "bungee",
+  "bfont": "baloo",
+  "trans": [
+   "zoom",
+   "tear"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 15
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/Scg1qO4oZ7KRFYn7q6Cf/28bRFqNvSghKgqVpFGwp/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=pO9anRid9upjlH8XOWEOYuhkRh8="
+}

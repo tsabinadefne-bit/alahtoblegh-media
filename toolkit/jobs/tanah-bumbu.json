@@ -1,0 +1,65 @@
+{
+ "slug": "tanah-bumbu",
+ "city": "TANAH BUMBU",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "calendar",
+  "capital",
+  "sign",
+  "harbor",
+  "law",
+  "enggang"
+ ],
+ "facts": [
+  "Tanah Bumbu dibentuk 8 April 2003, mekar dari Kabupaten Kotabaru!",
+  "Ibu kotanya Batulicin!",
+  "Mottonya: Bersujud!",
+  "Di sini ada Kawasan Industri Batulicin!",
+  "Tanah Bumbu lahir lewat undang-undang yang sama dengan Kabupaten Balangan, UU Nomor 2 Tahun 2003!"
+ ],
+ "ending": "Pernah ke Tanah Bumbu? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] TANAH BUMBU! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — tanah Bumbu dibentuk 8 April 2003, mekar dari Kabupaten Kotabaru! [proudly] Yang kedua: ibu kotanya Batulicin! [surprised] Yang ketiga — mottonya: Bersujud! Yang keempat: di sini ada Kawasan Industri Batulicin! [happy] Dan yang kelima: tanah Bumbu lahir lewat undang-undang yang sama dengan Kabupaten Balangan, UU Nomor 2 Tahun 2003! [warmly] Pernah ke Tanah Bumbu? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "day": "8",
+   "month": "APR",
+   "year": "2003"
+  },
+  {
+   "name": "BATULICIN"
+  },
+  {
+   "text": "BERSUJUD"
+  },
+  {},
+  {
+   "text": "No. 2 / 2003"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#7A3B12",
+  "bg2": "#F6C28B",
+  "card": "#FFF4E6",
+  "ink": "#2E1608",
+  "accent": "#2E8B57"
+ },
+ "emoji": "⚓",
+ "style": {
+  "sky": "day",
+  "cap": "sticky",
+  "title": "stamp",
+  "tfont": "bangers",
+  "bfont": "patrick",
+  "trans": [
+   "flip",
+   "tear"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 21
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/bms9OylzTC6nIOwDQoev/d8Xgy8JNJCY2LYj01FrT/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=Je7oudYpxK_qLCWXKDWoOK4gCNk="
+}

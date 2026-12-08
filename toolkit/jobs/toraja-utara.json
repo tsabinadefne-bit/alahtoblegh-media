@@ -1,0 +1,56 @@
+{
+ "city": "TORAJA UTARA",
+ "palette_idx": 0,
+ "title_scene": "tongkonan",
+ "scenes": [
+  "capital",
+  "split",
+  "tongkonan",
+  "award",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Ibu kotanya Rantepao, yang dikenal sebagai pusat budaya Toraja!",
+  "Toraja Utara lahir tahun 2008, hasil pemekaran dari Tana Toraja.",
+  "Ada Ke'te Kesu', desa adat dengan rumah tongkonan dan lumbung padi alang.",
+  "Ke'te Kesu' masuk daftar sementara Warisan Dunia UNESCO sejak 2009.",
+  "Toraja Utara punya 21 kecamatan."
+ ],
+ "ending": "Pernah ke Toraja Utara? Tulis di komentar, dan tag temanmu yang asli Toraja!",
+ "script": "[excited] TORAJA UTARA! Sulawesi Selatan! Ini lima faktanya! [proudly] Yang pertama — ibu kotanya Rantepao… yang dikenal sebagai pusat budaya Toraja! Yang kedua: Toraja Utara lahir tahun 2008, hasil pemekaran dari Tana Toraja. [curious] Yang ketiga: di sini ada Ke'te Kesu', desa adat dengan rumah tongkonan dan lumbung padi alang! [surprised] Yang keempat — Ke'te Kesu' masuk daftar sementara Warisan Dunia UNESCO sejak 2009! [happy] Dan yang kelima: Toraja Utara punya 21 kecamatan! [warmly] Pernah ke Toraja Utara? Tulis di komentar, dan tag temanmu yang asli Toraja!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/dEbxrzMlQWPdrcpBCNf4/42cHf6TQwHunD6iYqWQT/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=RZO6KTkA2yWBCLe71L4FjIXEUNY=",
+ "slug": "toraja-utara",
+ "subtitle": "SULAWESI SELATAN",
+ "style": {
+  "sky": "sunset",
+  "cap": "sticky",
+  "title": "bounce",
+  "tfont": "anton",
+  "bfont": "fredoka",
+  "trans": [
+   "iris",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "name": "RANTEPAO"
+  },
+  {
+   "a": "2008",
+   "b": "PEMEKARAN"
+  },
+  {
+   "buffalo": false
+  },
+  {
+   "text": "UNESCO"
+  },
+  {
+   "num": "21"
+  },
+  {}
+ ]
+}

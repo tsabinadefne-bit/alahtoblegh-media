@@ -1,0 +1,49 @@
+{
+ "slug": "kota-kendari",
+ "city": "KENDARI",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 8,
+ "title_scene": "bridge",
+ "scenes": [
+  "harbor",
+  "ship",
+  "people",
+  "bridge",
+  "law",
+  "chat"
+ ],
+ "facts": [
+  "Nama Kendari berasal dari kata Kandai: alat kayu atau bambu untuk mendorong perahu!",
+  "Hari jadinya 9 Mei 1831, saat Vosmaer datang dan memetakan Teluk Kendari.",
+  "Waktu itu, di tepi teluknya sudah tinggal orang Bajo dan orang Bugis!",
+  "Jembatan Teluk Kendari panjangnya sekitar 1,3 km, membelah teluk!",
+  "Kendari resmi jadi kota madya lewat undang-undang tahun 1995."
+ ],
+ "ending": "Pernah ke Kendari? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] KENDARI! Ibu kota Sulawesi Tenggara! Ada lima fakta, gas! [curious] Yang pertama — nama Kendari berasal dari kata Kandai… alat dari kayu atau bambu untuk mendorong perahu! [proudly] Yang kedua: hari jadinya 9 Mei 1831, saat Vosmaer datang dan memetakan Teluk Kendari. Yang ketiga: waktu itu, di tepi teluknya sudah tinggal orang Bajo dan orang Bugis! [surprised] Yang keempat — Jembatan Teluk Kendari panjangnya sekitar 1,3 kilometer, membelah teluk! [happy] Dan yang kelima: Kendari resmi jadi kota madya lewat undang-undang tahun 1995! [warmly] Pernah ke Kendari? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/gAxXPT6phfT4z5Cpx5Hj/RlmFIsfz1uVuByzwuV4o/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=zTATmDmKD2j4DaQrbQ_NJM_KMTo=",
+ "style": {
+  "sky": "night",
+  "cap": "bubble",
+  "title": "hang",
+  "tfont": "bangers",
+  "bfont": "fredoka",
+  "trans": [
+   "tear",
+   "zoom"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {},
+  {
+   "text": "BAJO & BUGIS"
+  },
+  {},
+  {
+   "text": "UU 1995"
+  },
+  {}
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "kolaka-utara",
+ "city": "KOLAKA UTARA",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 6,
+ "title_scene": "peak",
+ "scenes": [
+  "sign",
+  "peak",
+  "law",
+  "calendar",
+  "rain",
+  "chat"
+ ],
+ "facts": [
+  "Julukannya Lipu Patowonua: Bumi Empat Negeri yang Dipersatukan!",
+  "Di sini ada Gunung Mekongga, puncak tertinggi di Sulawesi Tenggara!",
+  "Kabupaten ini dibentuk lewat Undang-Undang Nomor 29 Tahun 2003.",
+  "Hari jadinya diperingati setiap 7 Januari, sejak 2004.",
+  "Ibu kotanya di Lasusua, dan curah hujannya tinggi hampir sepanjang tahun!"
+ ],
+ "ending": "Pernah ke Kolaka Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] KOLAKA UTARA! Sulawesi Tenggara! Ada lima fakta, gas! [proudly] Yang pertama — julukannya Lipu Patowonua… Bumi Empat Negeri yang Dipersatukan! [surprised] Yang kedua: di sini ada Gunung Mekongga, puncak TERTINGGI di Sulawesi Tenggara! [curious] Yang ketiga: kabupaten ini dibentuk lewat Undang-Undang Nomor 29 Tahun 2003. Yang keempat: hari jadinya diperingati setiap 7 Januari, sejak 2004! [happy] Dan yang kelima: ibu kotanya di Lasusua, dan curah hujannya tinggi hampir sepanjang tahun! [warmly] Pernah ke Kolaka Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/2T481tFXMgnnNkf4XWGP/8QLSExcvlBCZ6CehmEaS/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=q-U2AuSWsoGdCKBgb0OuZBiaO9c=",
+ "style": {
+  "sky": "night",
+  "cap": "bubble",
+  "title": "stamp",
+  "tfont": "bangers",
+  "bfont": "fredoka",
+  "trans": [
+   "iris",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "LIPU PATOWONUA"
+  },
+  {
+   "text": "GUNUNG MEKONGGA"
+  },
+  {
+   "text": "No. 29 / 2003"
+  },
+  {
+   "day": "7",
+   "month": "JANUARI"
+  },
+  {},
+  {}
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "kotawaringin-timur",
+ "city": "KOTAWARINGIN TIMUR",
+ "subtitle": "KALIMANTAN TENGAH",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "klotok",
+  "food",
+  "perisai",
+  "map",
+  "city",
+  "dayak"
+ ],
+ "facts": [
+  "Ibu kotanya Sampit, di tepi Sungai Mentaya!",
+  "Ikonnya ikan jelawat, sampai dibuat Taman Ikon Jelawat di tepi Mentaya!",
+  "Mottonya Habaring Hurung, artinya gotong royong dan saling membantu!",
+  "Kotawaringin Timur adalah kabupaten induk Katingan dan Seruyan!",
+  "Sampit adalah salah satu kota terbesar di Kalimantan Tengah!"
+ ],
+ "ending": "Pernah ke Kotawaringin Timur? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] KOTAWARINGIN TIMUR! Kalimantan Tengah! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Sampit, di tepi Sungai Mentaya! [proudly] Yang kedua: ikonnya ikan jelawat, sampai dibuat Taman Ikon Jelawat di tepi Mentaya! [surprised] Yang ketiga — mottonya Habaring Hurung, artinya gotong royong dan saling membantu! Yang keempat: Kotawaringin Timur adalah kabupaten induk Katingan dan Seruyan! [happy] Dan yang kelima: Sampit adalah salah satu kota terbesar di Kalimantan Tengah! [warmly] Pernah ke Kotawaringin Timur? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "text": "SUNGAI MENTAYA"
+  },
+  {},
+  {
+   "text": "HABARING HURUNG"
+  },
+  {},
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#0F4C75",
+  "bg2": "#9AD0EC",
+  "card": "#FFF6E0",
+  "ink": "#10202E",
+  "accent": "#F2BE22"
+ },
+ "emoji": "🐟",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "hang",
+  "tfont": "lilita",
+  "bfont": "baloo",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 31
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/iMCUGK7E4kbyAVFluuCf/kcxEtKkVQO12uPGZXBxa/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=twiXLuvvmKP5p5aQxfIi8_XVeLg="
+}

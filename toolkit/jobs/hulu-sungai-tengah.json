@@ -1,0 +1,63 @@
+{
+ "slug": "hulu-sungai-tengah",
+ "city": "HULU SUNGAI TENGAH",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "rainforest",
+  "mountain",
+  "area",
+  "perisai",
+  "orangutan"
+ ],
+ "facts": [
+  "Ibu kotanya Barabai!",
+  "Hulu Sungai Tengah disebut satu-satunya kabupaten di Kalimantan Selatan yang bebas tambang batu bara dan sawit!",
+  "Di sini membentang hutan Pegunungan Meratus!",
+  "Hutan Meratus luasnya lebih dari satu juta hektare, tersebar di delapan kabupaten!",
+  "Mottonya: Murakata!"
+ ],
+ "ending": "Pernah ke Hulu Sungai Tengah? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] HULU SUNGAI TENGAH! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Barabai! [proudly] Yang kedua: hulu Sungai Tengah disebut satu-satunya kabupaten di Kalimantan Selatan yang bebas tambang batu bara dan sawit! [surprised] Yang ketiga — di sini membentang hutan Pegunungan Meratus! Yang keempat: hutan Meratus luasnya lebih dari satu juta hektare, tersebar di delapan kabupaten! [happy] Dan yang kelima: mottonya: Murakata! [warmly] Pernah ke Hulu Sungai Tengah? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "BARABAI"
+  },
+  {
+   "text": "HUTAN LESTARI"
+  },
+  {},
+  {
+   "text": "> 1 JUTA HA"
+  },
+  {
+   "text": "MURAKATA"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#145A5A",
+  "bg2": "#A6E3D7",
+  "card": "#F4FFF9",
+  "ink": "#0E2A2A",
+  "accent": "#D7263D"
+ },
+ "emoji": "🌳",
+ "style": {
+  "sky": "night",
+  "cap": "postcard",
+  "title": "stamp",
+  "tfont": "bangers",
+  "bfont": "fredoka",
+  "trans": [
+   "flip",
+   "slide"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 16
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/PZGDze1SanKT48jI7ivI/KSsCCS6bA1S5rbgccx4f/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=5yFvJszQ0VAbMrfOQrprS6A2BSo="
+}

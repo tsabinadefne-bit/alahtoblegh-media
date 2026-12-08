@@ -1,0 +1,61 @@
+{
+ "slug": "tabalong",
+ "city": "TABALONG",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "mine",
+  "perisai",
+  "area",
+  "mountain",
+  "betang"
+ ],
+ "facts": [
+  "Ibu kotanya Tanjung, atau Tanjung Tabalong!",
+  "Ekonominya digerakkan tambang batu bara Adaro, salah satu produsen batu bara terbesar di dunia!",
+  "Mottonya Saraba Kawa, artinya serba bisa!",
+  "Luas wilayahnya sekitar 3.550 kilometer persegi!",
+  "Pegunungan Meratus juga membentang sampai Tabalong!"
+ ],
+ "ending": "Pernah ke Tabalong? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] TABALONG! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Tanjung, atau Tanjung Tabalong! [proudly] Yang kedua: ekonominya digerakkan tambang batu bara Adaro, salah satu produsen batu bara terbesar di dunia! [surprised] Yang ketiga — mottonya Saraba Kawa, artinya serba bisa! Yang keempat: luas wilayahnya sekitar 3.550 kilometer persegi! [happy] Dan yang kelima: pegunungan Meratus juga membentang sampai Tabalong! [warmly] Pernah ke Tabalong? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "TANJUNG"
+  },
+  {},
+  {
+   "text": "SARABA KAWA"
+  },
+  {
+   "text": "± 3.550 km²"
+  },
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#1E5B3A",
+  "bg2": "#8FD3A8",
+  "card": "#FFF3DC",
+  "ink": "#1E1A1A",
+  "accent": "#E23D2E"
+ },
+ "emoji": "⛏️",
+ "style": {
+  "sky": "day",
+  "cap": "strip",
+  "title": "stamp",
+  "tfont": "luckiest",
+  "bfont": "patrick",
+  "trans": [
+   "tear",
+   "zoom"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 18
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/4SDICyd9CTlc7NirTeRu/yr6oxfzphIUWzfyIRqJi/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=mkoMMuFCN02D3IWHLELMzlJEdck="
+}

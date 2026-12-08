@@ -1,0 +1,57 @@
+{
+ "slug": "banjar",
+ "city": "BANJAR",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "mosque",
+  "palace",
+  "gold",
+  "klotok",
+  "food",
+  "dayak"
+ ],
+ "facts": [
+  "Ibu kotanya Martapura, yang dijuluki Serambi Mekkah!",
+  "Martapura dulunya ibu kota Kesultanan Banjar!",
+  "Martapura juga dikenal sebagai Kota Intan, dengan Pasar Intan Cahaya Bumi Selamat!",
+  "Di Lok Baintan ada pasar terapung, pedagangnya berjualan di atas perahu!",
+  "Ada kue khas Wadai 41, alias 41 macam kue, di Pasar Batuah Martapura!"
+ ],
+ "ending": "Pernah ke Banjar? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] BANJAR! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Martapura, yang dijuluki Serambi Mekkah! [proudly] Yang kedua: martapura dulunya ibu kota Kesultanan Banjar! [surprised] Yang ketiga — martapura juga dikenal sebagai Kota Intan, dengan Pasar Intan Cahaya Bumi Selamat! Yang keempat: di Lok Baintan ada pasar terapung, pedagangnya berjualan di atas perahu! [happy] Dan yang kelima: ada kue khas Wadai 41, alias 41 macam kue, di Pasar Batuah Martapura! [warmly] Pernah ke Banjar? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {},
+  {},
+  {},
+  {
+   "text": "PASAR TERAPUNG"
+  },
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#0F4C75",
+  "bg2": "#9AD0EC",
+  "card": "#FFF6E0",
+  "ink": "#10202E",
+  "accent": "#F2BE22"
+ },
+ "emoji": "🕌",
+ "style": {
+  "sky": "sunset",
+  "cap": "postcard",
+  "title": "hang",
+  "tfont": "luckiest",
+  "bfont": "fredoka",
+  "trans": [
+   "iris",
+   "zoom"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 13
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/0z6y903GalbWlOgvjlwj/aXkRGIHsuOYwwy1CTFmq/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=6rlgB6ieB3bzGIHMEG-wuVSuv94="
+}

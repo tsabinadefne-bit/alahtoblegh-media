@@ -1,0 +1,59 @@
+{
+ "slug": "barito-kuala",
+ "city": "BARITO KUALA",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "bridge",
+  "bridge",
+  "island",
+  "area",
+  "klotok"
+ ],
+ "facts": [
+  "Ibu kotanya Marabahan, di tepi Sungai Barito!",
+  "Ada Jembatan Rumpiang sepanjang 753 meter, diresmikan tahun 2008!",
+  "Jembatan Barito yang panjangnya sekitar satu kilometer juga ada di sini!",
+  "Ada Pulau Kembang, pulau kecil yang dihuni ratusan monyet liar!",
+  "Mottonya Selidah, dengan luas wilayah sekitar 3.000 kilometer persegi!"
+ ],
+ "ending": "Pernah ke Barito Kuala? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] BARITO KUALA! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Marabahan, di tepi Sungai Barito! [proudly] Yang kedua: ada Jembatan Rumpiang sepanjang 753 meter, diresmikan tahun 2008! [surprised] Yang ketiga — jembatan Barito yang panjangnya sekitar satu kilometer juga ada di sini! Yang keempat: ada Pulau Kembang, pulau kecil yang dihuni ratusan monyet liar! [happy] Dan yang kelima: mottonya Selidah, dengan luas wilayah sekitar 3.000 kilometer persegi! [warmly] Pernah ke Barito Kuala? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "MARABAHAN"
+  },
+  {},
+  {},
+  {},
+  {
+   "text": "± 3.000 km²"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#5B2A6E",
+  "bg2": "#E7B8E0",
+  "card": "#FFF0F6",
+  "ink": "#2A1230",
+  "accent": "#F5B700"
+ },
+ "emoji": "🌉",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "bounce",
+  "tfont": "titan",
+  "bfont": "patrick",
+  "trans": [
+   "slide",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 14
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/QuTqbjmbNEuxMRgNhOpe/AFw96zHHJm1jHcQ5sdJE/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=0Qw6gaKddKf02G0EofNrlB6tGdE="
+}

@@ -1,0 +1,54 @@
+{
+ "city": "BOMBANA",
+ "palette_idx": 9,
+ "title_scene": "gold",
+ "scenes": [
+  "people",
+  "figure",
+  "law",
+  "gold",
+  "capital",
+  "chat"
+ ],
+ "facts": [
+  "Suku aslinya adalah suku Moronene!",
+  "Di masa lalu, Kerajaan Moronene merupakan kerajaan bawahan Kesultanan Buton.",
+  "Bombana resmi jadi kabupaten tahun 2003.",
+  "Bombana pernah heboh karena penemuan emas di Sungai Tahi Ite, sampai pendulang dari luar pulau berdatangan!",
+  "Wilayahnya mencakup sebagian besar Pulau Kabaena, ibu kotanya di Rumbia."
+ ],
+ "ending": "Pernah ke Bombana? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/UM5oYKRhS5dEZaI7BdEz/Mq1Dlw3eQCnG6FvbQvg1/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=tFLggNaAwTGCCplj6KQK_Ks8Bac=",
+ "slug": "bombana",
+ "subtitle": "SULAWESI TENGGARA",
+ "script": "[excited] BOMBANA! Sulawesi Tenggara! Ini lima faktanya! [proudly] Yang pertama — suku aslinya adalah suku Moronene! [curious] Yang kedua: di masa lalu, Kerajaan Moronene merupakan kerajaan bawahan Kesultanan Buton. Yang ketiga: Bombana resmi jadi kabupaten tahun 2003. [surprised] Yang keempat — Bombana pernah heboh karena penemuan EMAS di sepanjang Sungai Tahi Ite… sampai pendulang dari luar pulau berdatangan! [happy] Dan yang kelima: wilayahnya mencakup sebagian besar Pulau Kabaena, dan ibu kotanya di Rumbia! [warmly] Pernah ke Bombana? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "style": {
+  "sky": "day",
+  "cap": "sticky",
+  "title": "hang",
+  "tfont": "luckiest",
+  "bfont": "poppins",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "SUKU MORONENE"
+  },
+  {
+   "text": "KESULTANAN BUTON",
+   "rooster": false
+  },
+  {
+   "text": "TAHUN 2003"
+  },
+  {},
+  {
+   "name": "RUMBIA"
+  },
+  {}
+ ]
+}

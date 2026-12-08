@@ -1,0 +1,49 @@
+{
+ "slug": "sinjai",
+ "city": "SINJAI",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 11,
+ "title_scene": "mangrove",
+ "scenes": [
+  "sign",
+  "mangrove",
+  "mangrove",
+  "megalith",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Julukannya Bumi Panrita Kitta!",
+  "Ada hutan mangrove Tongke-Tongke yang dibangun swadaya oleh masyarakatnya sendiri.",
+  "Hutan mangrove ini diklaim yang terluas di Sulawesi Selatan.",
+  "Ada situs megalitik Batu Pake Gojeng, yang puncaknya pernah jadi benteng pengintaian Jepang.",
+  "Sinjai punya 9 kecamatan, salah satunya Kecamatan Pulau Sembilan."
+ ],
+ "ending": "Pernah ke Sinjai? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] SINJAI! Sulawesi Selatan! Lima fakta, gas! [proudly] Fakta satu — julukannya Bumi Panrita Kitta! [surprised] Fakta dua — di sini ada hutan mangrove Tongke-Tongke… yang dibangun SWADAYA oleh masyarakatnya sendiri! Fakta tiga: hutan mangrove ini diklaim yang terluas di Sulawesi Selatan. [curious] Fakta empat: ada situs megalitik Batu Pake Gojeng… yang puncaknya pernah jadi benteng pengintaian Jepang! [happy] Fakta lima: Sinjai punya 9 kecamatan — salah satunya Kecamatan Pulau Sembilan! [warmly] Pernah ke Sinjai? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/7KFjmBI7zPhz4jjY6aSj/EAFJRPpgoMj3Cv7UOv6A/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=UwGUaqU6KbZJhTbbYoDztgAWTmc=",
+ "style": {
+  "sky": "day",
+  "cap": "sticky",
+  "title": "bounce",
+  "tfont": "luckiest",
+  "bfont": "baloo",
+  "trans": [
+   "flip",
+   "tear"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "BUMI PANRITA KITTA"
+  },
+  {},
+  {},
+  {},
+  {
+   "num": "9"
+  },
+  {}
+ ]
+}

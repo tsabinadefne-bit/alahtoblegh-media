@@ -1,0 +1,53 @@
+{
+ "city": "KONAWE KEPULAUAN",
+ "palette_idx": 4,
+ "title_scene": "island",
+ "scenes": [
+  "island",
+  "sign",
+  "law",
+  "chat2",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Kabupaten ini pada dasarnya satu pulau: Pulau Wawonii!",
+  "Dulu pulau ini dikenal dengan nama Wowoni.",
+  "Konawe Kepulauan resmi mekar dari Kabupaten Konawe tahun 2013.",
+  "Di pulau ini dituturkan bahasa sendiri: bahasa Wawonii!",
+  "Ada 7 kecamatan, dengan ibu kota di Langara, Wawonii Barat."
+ ],
+ "ending": "Pernah ke Wawonii? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/P9hNktlCKW8w50XyBwSp/2eqvwar8NOv2WJ2j9Zvg/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=nGQa_mj4zKjnnK1PSA7bmEFT9ak=",
+ "slug": "konawe-kepulauan",
+ "subtitle": "SULAWESI TENGGARA",
+ "script": "[excited] KONAWE KEPULAUAN! Sulawesi Tenggara! Ada lima fakta, gas! [surprised] Yang pertama — kabupaten ini pada dasarnya SATU PULAU… Pulau Wawonii! Yang kedua: dulu pulau ini dikenal dengan nama… Wowoni! [curious] Yang ketiga: Konawe Kepulauan resmi mekar dari Kabupaten Konawe tahun 2013. Yang keempat: di pulau ini dituturkan bahasa sendiri — bahasa Wawonii! [happy] Dan yang kelima: ada 7 kecamatan, dengan ibu kota di Langara, Wawonii Barat! [warmly] Pernah ke Wawonii? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "stamp",
+  "tfont": "archivo",
+  "bfont": "patrick",
+  "trans": [
+   "zoom",
+   "iris"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {
+   "text": "WOWONI"
+  },
+  {
+   "text": "MEKAR 2013"
+  },
+  {
+   "text": "BAHASA WAWONII"
+  },
+  {
+   "num": "7"
+  },
+  {}
+ ]
+}

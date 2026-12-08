@@ -1,0 +1,55 @@
+{
+ "slug": "muna-barat",
+ "city": "MUNA BARAT",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 4,
+ "title_scene": "sea",
+ "scenes": [
+  "law",
+  "sign",
+  "districts",
+  "islands",
+  "capital",
+  "chat"
+ ],
+ "facts": [
+  "Kabupaten ini dibentuk lewat UU Nomor 14 Tahun 2014, mekar dari Kabupaten Muna!",
+  "Mottonya: Wite Barakati!",
+  "Wilayahnya terdiri dari 11 kecamatan.",
+  "Di utara, Muna Barat berbatasan langsung dengan Selat Tiworo, lengkap dengan pulau-pulau kecilnya!",
+  "Ibu kotanya di Laworo."
+ ],
+ "ending": "Pernah ke Muna Barat? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] MUNA BARAT! Sulawesi Tenggara! Ini lima faktanya! [curious] Yang pertama — kabupaten ini dibentuk lewat Undang-Undang Nomor 14 Tahun 2014, mekar dari Kabupaten Muna! [proudly] Yang kedua: mottonya Wite Barakati! Yang ketiga: wilayahnya terdiri dari 11 kecamatan. [surprised] Yang keempat — di sebelah utara, Muna Barat berbatasan langsung dengan Selat Tiworo, lengkap dengan pulau-pulau kecilnya! [happy] Dan yang kelima: ibu kotanya di Laworo! [warmly] Pernah ke Muna Barat? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/AeHNz7LLlINyr5xoqzYU/2LOWNHodtABVxxY4hTts/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=xld_c14eKmQ3X9b-Bn9eoz3ND4w=",
+ "style": {
+  "sky": "day",
+  "cap": "postcard",
+  "title": "bounce",
+  "tfont": "bungee",
+  "bfont": "patrick",
+  "trans": [
+   "zoom",
+   "iris"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "No. 14 / 2014"
+  },
+  {
+   "text": "WITE BARAKATI"
+  },
+  {
+   "num": "11"
+  },
+  {
+   "num": "SELAT TIWORO"
+  },
+  {
+   "name": "LAWORO"
+  },
+  {}
+ ]
+}

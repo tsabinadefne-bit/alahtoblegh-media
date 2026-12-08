@@ -1,0 +1,65 @@
+{
+ "slug": "melawi",
+ "city": "MELAWI",
+ "subtitle": "KALIMANTAN BARAT",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "calendar",
+  "area",
+  "dayak",
+  "festival",
+  "klotok"
+ ],
+ "facts": [
+  "Ibu kotanya Nanga Pinoh, di pertemuan Sungai Melawi dan Sungai Pinoh!",
+  "Melawi mekar dari Kabupaten Sintang lewat UU Nomor 34 Tahun 2003!",
+  "Luas wilayahnya sekitar 10.640 kilometer persegi!",
+  "Di pusat kota berdiri patung pejuang Apang Semangai!",
+  "Setiap tahun digelar Pekan Gawai Dayak di Nanga Pinoh!"
+ ],
+ "ending": "Pernah ke Melawi? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] MELAWI! Kalimantan Barat! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Nanga Pinoh, di pertemuan Sungai Melawi dan Sungai Pinoh! [proudly] Yang kedua: Melawi mekar dari Kabupaten Sintang lewat UU Nomor 34 Tahun 2003! [surprised] Yang ketiga — luas wilayahnya sekitar 10.640 kilometer persegi! Yang keempat: di pusat kota berdiri patung pejuang Apang Semangai! [happy] Dan yang kelima: Setiap tahun digelar Pekan Gawai Dayak di Nanga Pinoh! [warmly] Pernah ke Melawi? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "NANGA PINOH"
+  },
+  {
+   "day": "2003",
+   "month": "",
+   "year": null
+  },
+  {
+   "text": "± 10.640 km²"
+  },
+  {},
+  {},
+  {
+   "text": "SUNGAI MELAWI"
+  }
+ ],
+ "palette": {
+  "bg1": "#0F4C75",
+  "bg2": "#9AD0EC",
+  "card": "#FFF6E0",
+  "ink": "#10202E",
+  "accent": "#F2BE22"
+ },
+ "emoji": "🌾",
+ "style": {
+  "sky": "day",
+  "cap": "strip",
+  "title": "stamp",
+  "tfont": "luckiest",
+  "bfont": "patrick",
+  "trans": [
+   "tear",
+   "zoom"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 43
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/hfFMhg0uj2QI8HmGF3z3/hm2FNZRu5MRIFabirG7g/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=UKjG3gp_x9SneXhELo6xNhwF7do="
+}

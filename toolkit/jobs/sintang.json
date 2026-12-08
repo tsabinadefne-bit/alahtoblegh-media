@@ -1,0 +1,61 @@
+{
+ "slug": "sintang",
+ "city": "SINTANG",
+ "subtitle": "KALIMANTAN BARAT",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "mountain",
+  "area",
+  "dayak",
+  "betang",
+  "klotok"
+ ],
+ "facts": [
+  "Ibu kotanya Sintang, di pertemuan Sungai Kapuas dan Sungai Melawi!",
+  "Ada Bukit Kelam, yang disebut-sebut batu monolit terbesar di dunia!",
+  "Tinggi Bukit Kelam sekitar 1.002 meter!",
+  "Legendanya, Bukit Kelam diangkat oleh raksasa bernama Bujang Beji!",
+  "Ada Rumah Betang Ensaid Panjang yang terkenal!"
+ ],
+ "ending": "Pernah ke Sintang? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] SINTANG! Kalimantan Barat! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Sintang, di pertemuan Sungai Kapuas dan Sungai Melawi! [proudly] Yang kedua: ada Bukit Kelam, yang disebut-sebut batu monolit terbesar di dunia! [surprised] Yang ketiga — Tinggi Bukit Kelam sekitar 1.002 meter! Yang keempat: Legendanya, Bukit Kelam diangkat oleh raksasa bernama Bujang Beji! [happy] Dan yang kelima: ada Rumah Betang Ensaid Panjang yang terkenal! [warmly] Pernah ke Sintang? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "SINTANG"
+  },
+  {},
+  {
+   "text": "1.002 m"
+  },
+  {},
+  {},
+  {
+   "text": "SUNGAI KAPUAS"
+  }
+ ],
+ "palette": {
+  "bg1": "#1E5B3A",
+  "bg2": "#8FD3A8",
+  "card": "#FFF3DC",
+  "ink": "#1E1A1A",
+  "accent": "#E23D2E"
+ },
+ "emoji": "⛰️",
+ "style": {
+  "sky": "day",
+  "cap": "strip",
+  "title": "bounce",
+  "tfont": "luckiest",
+  "bfont": "fredoka",
+  "trans": [
+   "tear",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 48
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/JDD2joO7ztQosJ6aLPkd/rxusCrwkyc0qTSCHcxSU/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=PLAbPMntXhocB5m3XIz4li2-LPQ="
+}

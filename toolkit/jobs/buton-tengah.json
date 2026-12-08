@@ -1,0 +1,56 @@
+{
+ "slug": "buton-tengah",
+ "city": "BUTON TENGAH",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 10,
+ "title_scene": "island",
+ "scenes": [
+  "split",
+  "island",
+  "law",
+  "capital",
+  "calendar",
+  "chat"
+ ],
+ "facts": [
+  "Walau namanya Buton, sebagian besar wilayahnya justru ada di Pulau Muna bagian selatan!",
+  "Sebagian kecil wilayahnya juga ada di Pulau Kabaena!",
+  "Buton Tengah dibentuk lewat Undang-Undang Nomor 15 Tahun 2014.",
+  "Ibu kotanya di Labungkari, Kecamatan Lakudo.",
+  "Buton Tengah lahir di hari yang sama dengan Buton Selatan: 24 Juli 2014!"
+ ],
+ "ending": "Pernah ke Buton Tengah? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] BUTON TENGAH! Sulawesi Tenggara! Ini lima faktanya! [surprised] Yang pertama — walau namanya Buton, sebagian besar wilayahnya justru ada di Pulau MUNA bagian selatan! [curious] Yang kedua: sebagian kecil wilayahnya juga ada di Pulau Kabaena! Yang ketiga: Buton Tengah dibentuk lewat Undang-Undang Nomor 15 Tahun 2014. [proudly] Yang keempat: ibu kotanya di Labungkari, Kecamatan Lakudo! [happy] Dan yang kelima — Buton Tengah lahir di hari yang sama dengan Buton Selatan… 24 Juli 2014! [warmly] Pernah ke Buton Tengah? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/pNtpi4pzb3PA7YEyJ56v/LO0zTrAqJAYLqwHfGBRb/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=8fcHucp4MrcKkaj9QbQFZAOETYg=",
+ "style": {
+  "sky": "sunset",
+  "cap": "sticky",
+  "title": "hang",
+  "tfont": "anton",
+  "bfont": "patrick",
+  "trans": [
+   "zoom",
+   "iris"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "a": "PULAU MUNA",
+   "b": "BUTON TENGAH"
+  },
+  {},
+  {
+   "text": "No. 15 / 2014"
+  },
+  {
+   "name": "LABUNGKARI"
+  },
+  {
+   "day": "24",
+   "month": "JULI",
+   "year": "2014"
+  },
+  {}
+ ]
+}

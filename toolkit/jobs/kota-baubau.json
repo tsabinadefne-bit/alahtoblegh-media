@@ -1,0 +1,55 @@
+{
+ "city": "BAUBAU",
+ "palette_idx": 6,
+ "title_scene": "fort",
+ "scenes": [
+  "fort",
+  "award",
+  "fort",
+  "calendar",
+  "calendar",
+  "chat"
+ ],
+ "facts": [
+  "Di sini ada Benteng Keraton Buton: benteng terluas di dunia!",
+  "Rekornya dicatat Guinness World Records dan MURI tahun 2006, luasnya sekitar 23 hektare.",
+  "Benteng ini punya 12 pintu gerbang yang disebut lawa.",
+  "Hari jadi Baubau ditetapkan tanggal 17 Oktober 1541.",
+  "Baubau resmi berstatus kota sejak 21 Juni 2001."
+ ],
+ "ending": "Pernah ke Baubau? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] BAUBAU! Sulawesi Tenggara! Ini lima faktanya! [proudly] Yang pertama — di sini ada Benteng Keraton Buton… benteng TERLUAS di dunia! [surprised] Yang kedua: rekornya dicatat Guinness World Records dan MURI tahun 2006… luasnya sekitar 23 hektare! Yang ketiga: benteng ini punya 12 pintu gerbang yang disebut lawa. [curious] Yang keempat: hari jadi Baubau ditetapkan tanggal 17 Oktober… tahun 1541! [happy] Dan yang kelima: Baubau resmi berstatus kota sejak 21 Juni 2001! [warmly] Pernah ke Baubau? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/XHgQRo5WID3dU96vHJ1u/5mn4Fk5eee9s5F3XkJTT/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=sRlPhixfpgn7FrD-S0v1yRIllMc=",
+ "slug": "kota-baubau",
+ "subtitle": "SULAWESI TENGGARA",
+ "style": {
+  "sky": "day",
+  "cap": "postcard",
+  "title": "stamp",
+  "tfont": "bungee",
+  "bfont": "fredoka",
+  "trans": [
+   "iris",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {
+   "text": "GUINNESS 2006"
+  },
+  {},
+  {
+   "day": "17",
+   "month": "OKTOBER",
+   "year": "1541"
+  },
+  {
+   "day": "21",
+   "month": "JUNI",
+   "year": "2001"
+  },
+  {}
+ ]
+}

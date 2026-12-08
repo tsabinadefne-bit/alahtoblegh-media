@@ -1,0 +1,51 @@
+{
+ "slug": "pangkep",
+ "city": "PANGKEP",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 10,
+ "title_scene": "islands",
+ "scenes": [
+  "islands",
+  "islands",
+  "map",
+  "reef",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Kabupaten ini punya sekitar 115 pulau!",
+  "Kecamatan Liukang Tangaya saja terdiri dari 55 pulau.",
+  "Pulau-pulau terluarnya justru lebih dekat ke Nusa Tenggara Barat.",
+  "Sekitar 43 pulau dari gugusan Spermonde masuk wilayah Pangkep.",
+  "Pangkep punya 13 kecamatan, dengan ibu kota di Kecamatan Pangkajene."
+ ],
+ "ending": "Pernah ke Pangkep? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] PANGKEP! Pangkajene dan Kepulauan, Sulawesi Selatan! Lima fakta, siap? [surprised] Fakta satu — kabupaten ini punya sekitar 115 PULAU! Fakta dua: Kecamatan Liukang Tangaya saja terdiri dari 55 pulau! [mischievously] Fakta tiga — pulau-pulau terluarnya justru lebih dekat ke Nusa Tenggara Barat… daripada ke ibu kota kabupatennya sendiri! Fakta empat: sekitar 43 pulau dari gugusan Spermonde masuk wilayah Pangkep. [happy] Fakta lima: Pangkep punya 13 kecamatan, dengan ibu kota di Kecamatan Pangkajene! [warmly] Pernah ke Pangkep? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/Aaq3NnSttZVnpAMBjRX6/gPBv6Ykp6jcYFWrnZkC9/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=brlzmnYPrPicbO6e_Wy9-sBv_As=",
+ "style": {
+  "sky": "night",
+  "cap": "bubble",
+  "title": "bounce",
+  "tfont": "bangers",
+  "bfont": "patrick",
+  "trans": [
+   "zoom",
+   "iris"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "num": "115 PULAU"
+  },
+  {
+   "num": "55 PULAU"
+  },
+  {},
+  {},
+  {
+   "num": "13"
+  },
+  {}
+ ]
+}

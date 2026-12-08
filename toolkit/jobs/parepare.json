@@ -1,0 +1,49 @@
+{
+ "city": "PAREPARE",
+ "palette_idx": 4,
+ "title_scene": "beach",
+ "scenes": [
+  "plane",
+  "love",
+  "love",
+  "mosque",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Parepare adalah kota kelahiran BJ Habibie, Presiden ketiga Indonesia!",
+  "Julukannya: Kota Cinta!",
+  "Ada Monumen Cinta Sejati Habibie-Ainun, diresmikan langsung oleh Pak Habibie tahun 2015.",
+  "Di sini juga ada Masjid Terapung BJ Habibie.",
+  "Kotanya mungil: cuma 4 kecamatan dan 22 kelurahan."
+ ],
+ "ending": "Pernah ke Parepare? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] PAREPARE! Sulawesi Selatan! Lima fakta, simak! [proudly] Fakta satu — Parepare adalah kota kelahiran BJ Habibie, Presiden ketiga Indonesia! [warmly] Fakta dua: julukannya… Kota Cinta! [curious] Fakta tiga: ada Monumen Cinta Sejati Habibie-Ainun… yang diresmikan langsung oleh Pak Habibie tahun 2015! Fakta empat: di sini juga ada Masjid Terapung BJ Habibie. [surprised] Fakta lima — kotanya mungil, cuma 4 kecamatan dan 22 kelurahan! [warmly] Pernah ke Parepare? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/mQndATeBMcPsbpYwtt2m/3DB6vz88sNCTmXOjZATb/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=oJmDVMSMfwfNhzPAjsAVmPtYN9s=",
+ "slug": "parepare",
+ "subtitle": "SULAWESI SELATAN",
+ "style": {
+  "sky": "sunset",
+  "cap": "postcard",
+  "title": "stamp",
+  "tfont": "titan",
+  "bfont": "patrick",
+  "trans": [
+   "zoom",
+   "iris"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "KOTA KELAHIRAN HABIBIE"
+  },
+  {},
+  {},
+  {},
+  {
+   "num": "4"
+  },
+  {}
+ ]
+}

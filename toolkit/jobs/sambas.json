@@ -1,0 +1,63 @@
+{
+ "slug": "sambas",
+ "city": "SAMBAS",
+ "subtitle": "KALIMANTAN BARAT",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "palace",
+  "calendar",
+  "mosque",
+  "food",
+  "klotok"
+ ],
+ "facts": [
+  "Ibu kotanya juga bernama Sambas!",
+  "Ada Istana Alwatzikhoebillah, istana Kesultanan Sambas!",
+  "Istana yang berdiri sekarang dibangun tahun 1933 sampai 1935!",
+  "Masjid Jami Sultan Muhammad Syafiuddin II di sini dibangun tahun 1885!",
+  "Makanan khasnya bubur pedas Sambas!"
+ ],
+ "ending": "Pernah ke Sambas? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] SAMBAS! Kalimantan Barat! Ini lima faktanya! [curious] Yang pertama — ibu kotanya juga bernama Sambas! [proudly] Yang kedua: ada Istana Alwatzikhoebillah, istana Kesultanan Sambas! [surprised] Yang ketiga — Istana yang berdiri sekarang dibangun tahun 1933 sampai 1935! Yang keempat: Masjid Jami Sultan Muhammad Syafiuddin II di sini dibangun tahun 1885! [happy] Dan yang kelima: Makanan khasnya bubur pedas Sambas! [warmly] Pernah ke Sambas? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "SAMBAS"
+  },
+  {},
+  {
+   "day": "1933",
+   "month": "",
+   "year": null
+  },
+  {},
+  {},
+  {
+   "text": "SUNGAI SAMBAS"
+  }
+ ],
+ "palette": {
+  "bg1": "#7A3B12",
+  "bg2": "#F6C28B",
+  "card": "#FFF4E6",
+  "ink": "#2E1608",
+  "accent": "#2E8B57"
+ },
+ "emoji": "🍲",
+ "style": {
+  "sky": "sunset",
+  "cap": "postcard",
+  "title": "bounce",
+  "tfont": "titan",
+  "bfont": "fredoka",
+  "trans": [
+   "zoom",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 45
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/qnKLzWBucYg6r4rOt0R3/zr6PgOYOnPj5trzlU51F/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=uHYoTdK4aeLKl7xykxCG4sUzn94="
+}

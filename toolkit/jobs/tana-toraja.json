@@ -1,0 +1,54 @@
+{
+ "city": "TANA TORAJA",
+ "palette_idx": 9,
+ "title_scene": "tongkonan",
+ "scenes": [
+  "tongkonan",
+  "people",
+  "split",
+  "capital",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Tana Toraja sering dijuluki Tanah Para Dewa!",
+  "Ada Rambu Solo, upacara pemakaman megah yang bisa berlangsung berhari-hari, bahkan berminggu-minggu.",
+  "Tahun 2008 wilayahnya dimekarkan jadi Tana Toraja dan Toraja Utara.",
+  "Ibu kotanya ada di Kecamatan Makale.",
+  "Sekarang Tana Toraja punya 19 kecamatan."
+ ],
+ "ending": "Pernah ke Tana Toraja? Tulis di komentar, dan tag temanmu yang asli Toraja!",
+ "script": "[excited] TANA TORAJA! Sulawesi Selatan! Ini lima faktanya! [dramatically] Fakta satu — Tana Toraja sering dijuluki… Tanah Para Dewa! [curious] Fakta dua: di sini ada Rambu Solo, upacara pemakaman megah yang bisa berlangsung berhari-hari… bahkan berminggu-minggu! [surprised] Fakta tiga — dulu wilayahnya lebih luas, sampai dimekarkan tahun 2008 jadi Tana Toraja dan Toraja Utara! Fakta empat: ibu kotanya ada di Kecamatan Makale. [happy] Fakta lima: sekarang Tana Toraja punya 19 kecamatan! [warmly] Pernah ke Tana Toraja? Tulis di komentar, dan tag temanmu yang asli Toraja!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/dwUwC3woPEjcjCZTrnMY/pVxarltDyLaiJQcq8IAf/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=IsUgjJ9LK0x12_sijR-8zh0KRKc=",
+ "slug": "tana-toraja",
+ "subtitle": "SULAWESI SELATAN",
+ "style": {
+  "sky": "night",
+  "cap": "bubble",
+  "title": "hang",
+  "tfont": "bangers",
+  "bfont": "poppins",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {
+   "text": "RAMBU SOLO"
+  },
+  {
+   "a": "TANA TORAJA",
+   "b": "TORAJA UTARA"
+  },
+  {
+   "name": "MAKALE"
+  },
+  {
+   "num": "19"
+  },
+  {}
+ ]
+}

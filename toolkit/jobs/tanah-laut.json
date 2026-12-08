@@ -1,0 +1,61 @@
+{
+ "slug": "tanah-laut",
+ "city": "TANAH LAUT",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "sign",
+  "beach",
+  "beach",
+  "peak",
+  "sasirangan"
+ ],
+ "facts": [
+  "Ibu kotanya Pelaihari!",
+  "Mottonya Tuntung Pandang, artinya enak dipandang sampai selamanya!",
+  "Garis pantainya panjang, sekitar 200 kilometer!",
+  "Pantai Takisung jadi primadona, ombaknya tenang karena menghadap Laut Jawa!",
+  "Ada wisata alam Gunung Kayangan!"
+ ],
+ "ending": "Pernah ke Tanah Laut? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] TANAH LAUT! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Pelaihari! [proudly] Yang kedua: mottonya Tuntung Pandang, artinya enak dipandang sampai selamanya! [surprised] Yang ketiga — garis pantainya panjang, sekitar 200 kilometer! Yang keempat: pantai Takisung jadi primadona, ombaknya tenang karena menghadap Laut Jawa! [happy] Dan yang kelima: ada wisata alam Gunung Kayangan! [warmly] Pernah ke Tanah Laut? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "PELAIHARI"
+  },
+  {
+   "text": "TUNTUNG PANDANG"
+  },
+  {},
+  {},
+  {
+   "text": "GUNUNG KAYANGAN"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#145A5A",
+  "bg2": "#A6E3D7",
+  "card": "#F4FFF9",
+  "ink": "#0E2A2A",
+  "accent": "#D7263D"
+ },
+ "emoji": "🏖️",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "hang",
+  "tfont": "bungee",
+  "bfont": "baloo",
+  "trans": [
+   "iris",
+   "slide"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 22
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/urGr0ZusqQqqv6yJ3JEl/6dojGjQj1UOTLz6jQBiO/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=SZu-p4TmjAsotRvVMXFdzalSIBc="
+}

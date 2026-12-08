@@ -1,0 +1,25 @@
+{
+ "slug": "bone",
+ "city": "BONE",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 6,
+ "title_scene": "palace",
+ "scenes": [
+  "palace",
+  "city",
+  "mountain",
+  "lake",
+  "sea",
+  "chat"
+ ],
+ "facts": [
+  "Hari jadinya 6 April, dan tahun 2025 sudah yang ke-695!",
+  "Ibu kotanya Watampone, di Kecamatan Tanete Riattang.",
+  "Bone punya 27 kecamatan.",
+  "Sebagai kabupaten, Bone dibentuk 4 Juli 1959.",
+  "Saat Hari Jadi ke-695, 10.000 bilah keris dan badik disucikan lewat ritual Mattompang."
+ ],
+ "ending": "Pernah ke Bone? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] BONE! Sulawesi Selatan! Lima fakta, simak! [curious] Fakta satu — hari jadinya 6 April… dan tahun 2025 kemarin sudah yang ke-695! [surprised] Hampir tujuh abad! Fakta dua: ibu kotanya Watampone, di Kecamatan Tanete Riattang. Fakta tiga: Bone punya 27 kecamatan — BANYAK! Fakta empat: sebagai kabupaten, Bone dibentuk 4 Juli 1959. [dramatically] Fakta lima… di Hari Jadi ke-695, sepuluh ribu bilah keris dan badik disucikan dalam ritual Mattompang! [warmly] Pernah ke Bone? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/BlIwRwLqV7tMtJC8wpot/FKs5yYUF112HubUYUhLt/content.mp3?Expires=1796529600&KeyName=assets-cdn-key-1&Signature=T5WKY_B2oKdo-qE6aVftJAW8nF8="
+}

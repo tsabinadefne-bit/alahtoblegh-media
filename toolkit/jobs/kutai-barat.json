@@ -1,0 +1,64 @@
+{
+ "slug": "kutai-barat",
+ "city": "KUTAI BARAT",
+ "subtitle": "KALIMANTAN TIMUR",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "districts",
+  "dayak",
+  "people",
+  "betang",
+  "savanna",
+  "rainforest"
+ ],
+ "facts": [
+  "Ibu kotanya Sendawar, kawasan gabungan tiga kecamatan: Barong Tongkok, Melak, dan Sekolaq Darat!",
+  "Lebih dari 60 persen penduduknya suku Dayak, terbanyak Dayak Tunjung!",
+  "Ada enam suku Dayak di sini: Tunjung, Benuaq, Kenyah, Bahau, Punan, dan Aoheng!",
+  "Rumah adatnya lamin, rumah panjang di atas tiang, dan Lamin Tolan disebut yang paling asli!",
+  "Ada Kersik Luway, hamparan pasir putih misterius di tengah hutan!"
+ ],
+ "ending": "Pernah ke Kutai Barat? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] KUTAI BARAT! Kalimantan Timur! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Sendawar, kawasan gabungan tiga kecamatan: Barong Tongkok, Melak, dan Sekolaq Darat! [proudly] Yang kedua: lebih dari enam puluh persen penduduknya suku Dayak, terbanyak Dayak Tunjung! Yang ketiga — ada enam suku Dayak di sini: Tunjung, Benuaq, Kenyah, Bahau, Punan, dan Aoheng! [happy] Yang keempat: rumah adatnya lamin, rumah panjang di atas tiang, dan Lamin Tolan disebut yang paling asli! [surprised] Dan yang kelima: ada Kersik Luway, hamparan pasir putih misterius di tengah hutan! [warmly] Pernah ke Kutai Barat? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "num": "3"
+  },
+  {
+   "text": "DAYAK TUNJUNG"
+  },
+  {
+   "n": 6,
+   "hat": "none",
+   "text": "6 SUKU DAYAK"
+  },
+  {
+   "text": "LAMIN"
+  },
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#5B2A6E",
+  "bg2": "#E7B8E0",
+  "card": "#FFF0F6",
+  "ink": "#2A1230",
+  "accent": "#F5B700"
+ },
+ "style": {
+  "sky": "night",
+  "cap": "sticky",
+  "title": "hang",
+  "tfont": "lilita",
+  "bfont": "baloo",
+  "trans": [
+   "zoom",
+   "flip"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 8
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/XlJuuaUDBRRhcCq6vuvV/W1W5cH6KUQ2QmOxgv4R7/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=n8QrjR0chMFT_AzDsc_awznCWjg="
+}

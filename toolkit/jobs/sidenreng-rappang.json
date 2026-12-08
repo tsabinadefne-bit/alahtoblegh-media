@@ -1,0 +1,50 @@
+{
+ "slug": "sidenreng-rappang",
+ "city": "SIDRAP",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 3,
+ "title_scene": "wind",
+ "scenes": [
+  "wind",
+  "wind",
+  "sign",
+  "calendar",
+  "sawah",
+  "chat"
+ ],
+ "facts": [
+  "Di sinilah pembangkit listrik tenaga angin komersial pertama di Indonesia!",
+  "Ada 30 kincir angin raksasa, masing-masing setinggi 80 meter dengan baling-baling 57 meter.",
+  "Total kapasitasnya 75 megawatt.",
+  "Saat diresmikan tahun 2018, Presiden bilang rasanya seperti di Eropa, tapi di Sidrap!",
+  "Sidrap juga dijuluki Kota Beras, salah satu lumbung padi Sulawesi Selatan."
+ ],
+ "ending": "Pernah ke Sidrap? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] SIDRAP! Sidenreng Rappang, Sulawesi Selatan! Lima fakta, gas! [surprised] Fakta satu — di sinilah pembangkit listrik tenaga ANGIN komersial PERTAMA di Indonesia! Fakta dua: ada 30 kincir angin raksasa… masing-masing setinggi 80 meter, dengan baling-baling 57 meter! [curious] Fakta tiga: total kapasitasnya 75 megawatt. [dramatically] Fakta empat — waktu meresmikannya tahun 2018, Presiden bilang rasanya seperti di Eropa… tapi di Sidrap! [happy] Fakta lima: Sidrap juga dijuluki Kota Beras, salah satu lumbung padi Sulawesi Selatan! [warmly] Pernah ke Sidrap? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/Q4SmGZ3Vnr4NZRgrJEmQ/9ivNhwzsYUSJBniIOtQa/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=h97AMLqjWpUdO-B5YKZTZVsXHO0=",
+ "style": {
+  "sky": "dawn",
+  "cap": "strip",
+  "title": "stamp",
+  "tfont": "lilita",
+  "bfont": "poppins",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {},
+  {
+   "text": "75 MEGAWATT"
+  },
+  {
+   "day": "2018",
+   "month": "DIRESMIKAN"
+  },
+  {},
+  {}
+ ]
+}

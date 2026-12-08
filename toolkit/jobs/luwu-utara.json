@@ -1,0 +1,56 @@
+{
+ "slug": "luwu-utara",
+ "city": "LUWU UTARA",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 3,
+ "title_scene": "mountain",
+ "scenes": [
+  "split",
+  "area",
+  "sign",
+  "plane",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Kabupaten ini lahir tahun 1999, hasil pemekaran dari Kabupaten Luwu.",
+  "Luasnya sekitar 7.500 km², salah satu yang terluas di Sulawesi Selatan.",
+  "Julukannya: Bumi Lamaranginang.",
+  "Ibu kotanya di Masamba, dan punya bandara sendiri: Bandara Andi Jemma.",
+  "Luwu Utara terdiri dari 15 kecamatan."
+ ],
+ "ending": "Pernah ke Luwu Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] LUWU UTARA! Sulawesi Selatan! Ini lima faktanya! [curious] Yang pertama — kabupaten ini lahir tahun 1999, hasil pemekaran dari Kabupaten Luwu. [surprised] Yang kedua — luasnya sekitar 7.500 kilometer persegi… salah satu yang terluas di Sulawesi Selatan! Yang ketiga: julukannya Bumi Lamaranginang. [happy] Yang keempat: ibu kotanya di Masamba, dan punya bandara sendiri — Bandara Andi Jemma! Dan yang kelima: Luwu Utara terdiri dari 15 kecamatan. [warmly] Pernah ke Luwu Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/hMTSymtDMHdCG6EwdviV/bCAumt68psn5SMGPLDYK/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=A4a8drbmwz8_otxJbd8yhtJMzfY=",
+ "style": {
+  "sky": "sunset",
+  "cap": "postcard",
+  "title": "stamp",
+  "tfont": "titan",
+  "bfont": "poppins",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "a": "1999",
+   "b": "MEKAR"
+  },
+  {
+   "text": "7.500 km²"
+  },
+  {
+   "text": "BUMI LAMARANGINANG"
+  },
+  {
+   "text": "BANDARA ANDI JEMMA"
+  },
+  {
+   "num": "15"
+  },
+  {}
+ ]
+}

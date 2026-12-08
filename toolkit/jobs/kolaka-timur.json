@@ -1,0 +1,51 @@
+{
+ "slug": "kolaka-timur",
+ "city": "KOLAKA TIMUR",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 11,
+ "title_scene": "cacao",
+ "scenes": [
+  "cacao",
+  "cacao",
+  "law",
+  "people",
+  "capital",
+  "chat"
+ ],
+ "facts": [
+  "Kolaka Timur disebut penghasil kakao terbesar di Sulawesi Tenggara!",
+  "Tahun 2018, Kementan menunjuknya mewakili Sultra untuk proyek percontohan kawasan kakao nasional.",
+  "Kabupaten ini dibentuk lewat Undang-Undang Nomor 8 Tahun 2013.",
+  "Mottonya bermakna: siapa yang menghormati adat, akan dihormati!",
+  "Ibu kotanya di Tirawuta."
+ ],
+ "ending": "Pernah ke Kolaka Timur? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] KOLAKA TIMUR! Sulawesi Tenggara! Ada lima fakta, simak! [proudly] Yang pertama — Kolaka Timur disebut sebagai penghasil KAKAO terbesar di Sulawesi Tenggara! [curious] Yang kedua: tahun 2018, Kementan menunjuknya mewakili Sultra untuk proyek percontohan kawasan kakao nasional. Yang ketiga: kabupaten ini dibentuk lewat Undang-Undang Nomor 8 Tahun 2013. [surprised] Yang keempat — mottonya bermakna: siapa yang menghormati adat, akan dihormati! [happy] Dan yang kelima: ibu kotanya di Tirawuta! [warmly] Pernah ke Kolaka Timur? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/fy3WzJNPBb4Syv9g42KJ/bSvSKFwIXuTWipbN6w0e/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=S5ztm93RIHKstds5tKwza0dV51Q=",
+ "style": {
+  "sky": "dawn",
+  "cap": "strip",
+  "title": "hang",
+  "tfont": "lilita",
+  "bfont": "baloo",
+  "trans": [
+   "flip",
+   "tear"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {},
+  {
+   "text": "No. 8 / 2013"
+  },
+  {
+   "text": "HORMATI ADAT"
+  },
+  {
+   "name": "TIRAWUTA"
+  },
+  {}
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "sanggau",
+ "city": "SANGGAU",
+ "subtitle": "KALIMANTAN BARAT",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "perisai",
+  "map",
+  "calendar",
+  "waterfall",
+  "dayak"
+ ],
+ "facts": [
+  "Ibu kotanya juga bernama Sanggau!",
+  "Mottonya Sanggau Permai!",
+  "Di sini ada Entikong, gerbang perbatasan Indonesia dan Malaysia!",
+  "Gedung PLBN Entikong yang baru diresmikan akhir 2016!",
+  "Ada Air Terjun Pancur Aji yang jadi wisata andalan!"
+ ],
+ "ending": "Pernah ke Sanggau? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] SANGGAU! Kalimantan Barat! Ini lima faktanya! [curious] Yang pertama — ibu kotanya juga bernama Sanggau! [proudly] Yang kedua: mottonya Sanggau Permai! [surprised] Yang ketiga — di sini ada Entikong, gerbang perbatasan Indonesia dan Malaysia! Yang keempat: Gedung PLBN Entikong yang baru diresmikan akhir 2016! [happy] Dan yang kelima: ada Air Terjun Pancur Aji yang jadi wisata andalan! [warmly] Pernah ke Sanggau? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "SANGGAU"
+  },
+  {
+   "text": "SANGGAU PERMAI"
+  },
+  {},
+  {
+   "day": "2016",
+   "month": "",
+   "year": null
+  },
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#145A5A",
+  "bg2": "#A6E3D7",
+  "card": "#F4FFF9",
+  "ink": "#0E2A2A",
+  "accent": "#D7263D"
+ },
+ "emoji": "🛂",
+ "style": {
+  "sky": "day",
+  "cap": "sticky",
+  "title": "stamp",
+  "tfont": "bangers",
+  "bfont": "patrick",
+  "trans": [
+   "flip",
+   "tear"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 46
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/jVotw5Ro3le4gpXp5MOs/TRHVenK5E7qDDmu7EKLk/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=6kTs4Z4De8Oynbu8GPibbuodcaY="
+}

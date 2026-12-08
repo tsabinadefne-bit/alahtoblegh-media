@@ -1,0 +1,63 @@
+{
+ "slug": "paser",
+ "city": "PASER",
+ "subtitle": "KALIMANTAN TIMUR",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "map",
+  "sign",
+  "palace",
+  "calendar",
+  "area",
+  "enggang"
+ ],
+ "facts": [
+  "Paser adalah kabupaten paling selatan di Kalimantan Timur!",
+  "Ibu kotanya dulu bernama Tanah Grogot, lalu resmi berganti nama jadi Tana Paser tahun 2013!",
+  "Dulu di sini ada Kesultanan Paser, yang sebelumnya bernama Kerajaan Sadurengas!",
+  "Paser pertama kali berdiri sebagai kabupaten pada tahun 1959!",
+  "Luas wilayahnya sekitar 11.600 kilometer persegi, dengan penduduk sekitar 300 ribu jiwa!"
+ ],
+ "ending": "Pernah ke Paser? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] PASER! Kalimantan Timur! Ini lima faktanya! [curious] Yang pertama — Paser adalah kabupaten paling selatan di Kalimantan Timur! [surprised] Yang kedua: ibu kotanya dulu bernama Tanah Grogot, lalu resmi berganti nama jadi Tana Paser tahun 2013! [proudly] Yang ketiga — dulu di sini ada Kesultanan Paser, yang sebelumnya bernama Kerajaan Sadurengas! Yang keempat: Paser pertama kali berdiri sebagai kabupaten pada tahun 1959! [happy] Dan yang kelima: luas wilayahnya sekitar sebelas ribu enam ratus kilometer persegi, dengan penduduk sekitar tiga ratus ribu jiwa! [warmly] Pernah ke Paser? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {},
+  {
+   "text": "TANA PASER",
+   "sub": "dulu TANAH GROGOT"
+  },
+  {},
+  {
+   "day": "1959",
+   "month": "",
+   "year": null
+  },
+  {
+   "text": "± 11.600 km²"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#145A5A",
+  "bg2": "#A6E3D7",
+  "card": "#F4FFF9",
+  "ink": "#0E2A2A",
+  "accent": "#D7263D"
+ },
+ "style": {
+  "sky": "day",
+  "cap": "postcard",
+  "title": "stamp",
+  "tfont": "titan",
+  "bfont": "patrick",
+  "trans": [
+   "slide",
+   "zoom"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 10
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/PupZehkiEXWxvhHIAJjZ/Qrp3cTqYBToEtp2MBytO/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=9eBGVjYqvj0GYAjdEhfEvT_DQHs="
+}

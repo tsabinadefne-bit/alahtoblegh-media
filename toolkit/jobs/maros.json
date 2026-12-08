@@ -1,0 +1,49 @@
+{
+ "slug": "maros",
+ "city": "MAROS",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 5,
+ "title_scene": "karst",
+ "scenes": [
+  "karst",
+  "area",
+  "cave",
+  "karst",
+  "sign",
+  "chat"
+ ],
+ "facts": [
+  "Karst Maros-Pangkep disebut kawasan karst terbesar kedua di dunia, setelah China!",
+  "Luas bentangannya sekitar 46.200 hektare, dari Maros sampai Pangkep.",
+  "Ada 268 gua, dan 89 di antaranya gua prasejarah dengan lukisan batu.",
+  "Ikonnya, Rammang-Rammang, ada di Desa Salenrang, Kecamatan Bontoa.",
+  "Bentangan karstnya diperkirakan terbentuk sejak 30 juta tahun lalu."
+ ],
+ "ending": "Pernah ke Maros? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] MAROS! Sulawesi Selatan! Lima fakta, simak! [surprised] Fakta satu — karst Maros-Pangkep disebut kawasan karst TERBESAR KEDUA di dunia… setelah China! Fakta dua: luas bentangannya sekitar 46.200 hektare, dari Maros sampai Pangkep. [curious] Fakta tiga: di kawasan ini ada 268 gua… dan 89 di antaranya gua prasejarah dengan lukisan batu! [happy] Fakta empat: ikonnya, Rammang-Rammang, ada di Desa Salenrang, Kecamatan Bontoa. [whispers] Fakta lima… bentangan karstnya diperkirakan sudah terbentuk sejak 30 juta tahun lalu! [warmly] Pernah ke Maros? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/S3ga9g3tKxBiuIpzZbcj/xd8H4AMPkes8ImG6Ivxk/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=YBC826mrtlPsCWGcpub0Wr6u-pU=",
+ "style": {
+  "sky": "sunset",
+  "cap": "postcard",
+  "title": "hang",
+  "tfont": "titan",
+  "bfont": "baloo",
+  "trans": [
+   "flip",
+   "tear"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {
+   "text": "46.200 HEKTARE"
+  },
+  {},
+  {},
+  {
+   "text": "30 JUTA TAHUN"
+  },
+  {}
+ ]
+}

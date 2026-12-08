@@ -1,0 +1,50 @@
+{
+ "slug": "wajo",
+ "city": "WAJO",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 6,
+ "title_scene": "lake",
+ "scenes": [
+  "silk",
+  "lake",
+  "award",
+  "festival",
+  "people",
+  "chat"
+ ],
+ "facts": [
+  "Sengkang, ibu kota Wajo, adalah penghasil sutra terbesar di Sulawesi Selatan!",
+  "Di sini ada Danau Tempe, luasnya sekitar 13 ribu hektare.",
+  "Danau Tempe disebut danau alami terbesar kedua di Sulawesi.",
+  "Setiap 23 Agustus ada festival meriah di Danau Tempe.",
+  "Kerajaan Wajo dulu bersifat elektif: pemimpin dipilih lewat kesepakatan."
+ ],
+ "ending": "Pernah ke Wajo? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] WAJO! Sulawesi Selatan! Ini lima faktanya! [proudly] Fakta satu — Sengkang, ibu kota Wajo, adalah penghasil SUTRA terbesar di Sulawesi Selatan! Fakta dua: di sini ada Danau Tempe, luasnya sekitar 13 ribu hektare! [curious] Fakta tiga: Danau Tempe disebut danau alami terbesar kedua di Sulawesi. [happy] Fakta empat: setiap 23 Agustus, ada festival meriah di Danau Tempe! [dramatically] Fakta lima… Kerajaan Wajo dulu bersifat elektif — pemimpinnya dipilih lewat kesepakatan, bukan cuma garis keturunan! [warmly] Pernah ke Wajo? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/ViYVHQXAHrCxcRsSp2ka/4UtUqvGhKwNdk2I9Jvrm/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=zK8iQWDI_nPfMLaxsbSTWtf2JD0=",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "hang",
+  "tfont": "archivo",
+  "bfont": "fredoka",
+  "trans": [
+   "iris",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {},
+  {
+   "text": "TERBESAR KE-2"
+  },
+  {},
+  {
+   "hat": "crown",
+   "text": "PEMIMPIN DIPILIH"
+  },
+  {}
+ ]
+}

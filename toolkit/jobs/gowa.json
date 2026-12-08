@@ -1,0 +1,52 @@
+{
+ "slug": "gowa",
+ "city": "GOWA",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 0,
+ "title_scene": "palace",
+ "scenes": [
+  "figure",
+  "ship",
+  "fort",
+  "calendar",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Gowa adalah tanah Sultan Hasanuddin, sang Ayam Jantan dari Timur!",
+  "Julukan itu justru diberikan oleh Belanda, karena beliau gigih melawan VOC.",
+  "Benteng Somba Opu pernah diserang Belanda tahun 1666, selama 40 hari 40 malam.",
+  "Hari jadi Gowa diperingati setiap 17 November.",
+  "Gowa punya 18 kecamatan, dengan ibu kota di Somba Opu."
+ ],
+ "ending": "Pernah ke Gowa? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] GOWA! Sulawesi Selatan! Ini lima faktanya! [dramatically] Fakta satu — Gowa adalah tanah Sultan Hasanuddin… sang AYAM JANTAN DARI TIMUR! Fakta dua: julukan itu justru diberikan oleh Belanda, karena beliau gigih melawan VOC! [curious] Fakta tiga: Benteng Somba Opu pernah diserang Belanda tahun 1666… selama 40 hari 40 malam! Fakta empat: hari jadi Gowa diperingati setiap 17 November. [happy] Fakta lima: sekarang Gowa punya 18 kecamatan, dengan ibu kota di Somba Opu! [warmly] Pernah ke Gowa? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/3B0HPX0iDriLhNcf9qA1/48cdpcSrOAchVq4SLi5f/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=Oq6FHEYC_S11MTdWAnHqNHjRz5g=",
+ "style": {
+  "sky": "day",
+  "cap": "sticky",
+  "title": "stamp",
+  "tfont": "luckiest",
+  "bfont": "fredoka",
+  "trans": [
+   "iris",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "SULTAN HASANUDDIN"
+  },
+  {},
+  {},
+  {
+   "day": "17",
+   "month": "NOVEMBER"
+  },
+  {
+   "num": "18"
+  },
+  {}
+ ]
+}

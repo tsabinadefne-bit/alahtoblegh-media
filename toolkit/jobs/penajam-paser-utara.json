@@ -1,0 +1,66 @@
+{
+ "slug": "penajam-paser-utara",
+ "city": "PENAJAM PASER UTARA",
+ "subtitle": "KALIMANTAN TIMUR",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "peak",
+  "calendar",
+  "law",
+  "city",
+  "perisai"
+ ],
+ "facts": [
+  "Sebagian wilayahnya, yaitu Kecamatan Sepaku, ditetapkan jadi kawasan inti Ibu Kota Nusantara!",
+  "Titik Nol Nusantara juga berada di Sepaku!",
+  "Tanggal 26 Agustus 2019, Presiden Jokowi mengumumkan ibu kota baru di Penajam Paser Utara dan Kutai Kartanegara!",
+  "Kabupaten ini dibentuk 10 April 2002 lewat UU Nomor 7 Tahun 2002, pisah dari Kabupaten Paser!",
+  "Penajam Paser Utara termasuk kabupaten termuda di Kalimantan Timur!"
+ ],
+ "ending": "Pernah ke Penajam Paser Utara? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] PENAJAM PASER UTARA! Kalimantan Timur! Ini lima faktanya! [surprised] Yang pertama — sebagian wilayahnya, yaitu Kecamatan Sepaku, ditetapkan jadi kawasan inti Ibu Kota Nusantara! [proudly] Yang kedua: Titik Nol Nusantara juga berada di Sepaku! [curious] Yang ketiga — tanggal 26 Agustus 2019, Presiden Jokowi mengumumkan ibu kota baru di Penajam Paser Utara dan Kutai Kartanegara! Yang keempat: kabupaten ini dibentuk 10 April 2002 lewat Undang-Undang Nomor 7 Tahun 2002, pisah dari Kabupaten Paser! [happy] Dan yang kelima: Penajam Paser Utara termasuk kabupaten termuda di Kalimantan Timur! [warmly] Pernah ke Penajam Paser Utara? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "IKN NUSANTARA"
+  },
+  {
+   "text": "TITIK NOL"
+  },
+  {
+   "day": "26",
+   "month": "AGU",
+   "year": "2019"
+  },
+  {
+   "text": "No. 7 / 2002"
+  },
+  {},
+  {
+   "text": "PPU"
+  }
+ ],
+ "palette": {
+  "bg1": "#2B2024",
+  "bg2": "#E9A23B",
+  "card": "#FFF1D0",
+  "ink": "#1A1214",
+  "accent": "#C8102E"
+ },
+ "style": {
+  "sky": "dawn",
+  "cap": "strip",
+  "title": "hang",
+  "tfont": "bangers",
+  "bfont": "baloo",
+  "trans": [
+   "flip",
+   "tear"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 11
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/Mn2YefTiJ3tYJusLPEAc/PfYmbvzF6LBVhawf1EyU/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=c-r3w2Bqg0FzOLX7niR_N68Z7TM="
+}

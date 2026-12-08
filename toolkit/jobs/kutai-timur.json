@@ -1,0 +1,56 @@
+{
+ "slug": "kutai-timur",
+ "city": "KUTAI TIMUR",
+ "subtitle": "KALIMANTAN TIMUR",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "mine",
+  "karst",
+  "cave",
+  "orangutan",
+  "area",
+  "sawit"
+ ],
+ "facts": [
+  "Ibu kotanya Sangatta, kota yang tumbuh karena tambang batu bara raksasa!",
+  "Di sini ada Karst Sangkulirang-Mangkalihat, dengan puluhan gua berisi lukisan tangan dan hewan purba!",
+  "Lukisan satwa di Gua Lubang Jeriji Saleh berusia sekitar 40 ribu tahun, dan sempat tercatat sebagai yang tertua di dunia!",
+  "Taman Nasional Kutai jadi rumah bagi orangutan Kalimantan!",
+  "Luas wilayahnya sekitar 35 ribu kilometer persegi!"
+ ],
+ "ending": "Pernah ke Kutai Timur? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] KUTAI TIMUR! Kalimantan Timur! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Sangatta, kota yang tumbuh karena tambang batu bara raksasa! [proudly] Yang kedua: di sini ada Karst Sangkulirang-Mangkalihat, dengan puluhan gua berisi lukisan tangan dan hewan purba! [surprised] Yang ketiga — lukisan satwa di Gua Lubang Jeriji Saleh berusia sekitar empat puluh ribu tahun, dan sempat tercatat sebagai yang tertua di dunia! [happy] Yang keempat: Taman Nasional Kutai jadi rumah bagi orangutan Kalimantan! Dan yang kelima: luas wilayahnya sekitar tiga puluh lima ribu kilometer persegi! [warmly] Pernah ke Kutai Timur? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {},
+  {},
+  {},
+  {},
+  {
+   "text": "± 35.000 km²"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#0F4C75",
+  "bg2": "#9AD0EC",
+  "card": "#FFF6E0",
+  "ink": "#10202E",
+  "accent": "#F2BE22"
+ },
+ "style": {
+  "sky": "day",
+  "cap": "strip",
+  "title": "stamp",
+  "tfont": "luckiest",
+  "bfont": "fredoka",
+  "trans": [
+   "slide",
+   "tear"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 7
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/0q14EKjgPPvkDYYhFvG7/4vInX1XiWELVsRKLNoNs/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=ZXYdkH4hoJexod8TyamcOen-jg4="
+}

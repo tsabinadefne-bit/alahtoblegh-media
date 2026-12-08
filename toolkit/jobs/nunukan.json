@@ -1,0 +1,64 @@
+{
+ "slug": "nunukan",
+ "city": "NUNUKAN",
+ "subtitle": "KALIMANTAN UTARA",
+ "palette_idx": 3,
+ "title_scene": "island",
+ "scenes": [
+  "split",
+  "sign",
+  "klotok",
+  "sea",
+  "law",
+  "sasirangan"
+ ],
+ "facts": [
+  "Di Nunukan ada Pulau Sebatik, satu pulau yang dibagi dua: separuh Indonesia, separuh Malaysia!",
+  "Di Sebatik berdiri Tugu Garuda Perkasa bertuliskan NKRI Harga Mati!",
+  "Dari Sebatik, kota Tawau di Malaysia cuma sejarak naik perahu!",
+  "Di lautnya ada Mercusuar Karang Unarang, penanda batas laut dengan Malaysia!",
+  "Nunukan resmi jadi kabupaten lewat UU Nomor 47 Tahun 1999, mekar dari Bulungan."
+ ],
+ "ending": "Pernah ke Nunukan? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] NUNUKAN! Kalimantan Utara! Ini lima faktanya! [surprised] Yang pertama — di Nunukan ada Pulau Sebatik, satu pulau yang dibagi dua: separuh Indonesia, separuh Malaysia! [proudly] Yang kedua: di Sebatik berdiri Tugu Garuda Perkasa, bertuliskan NKRI Harga Mati! [curious] Yang ketiga — dari Sebatik, kota Tawau di Malaysia cuma sejarak naik perahu! Yang keempat: di lautnya ada Mercusuar Karang Unarang, penanda batas laut dengan Malaysia! [happy] Dan yang kelima: Nunukan resmi jadi kabupaten lewat Undang-Undang Nomor 47 Tahun 1999, mekar dari Bulungan! [warmly] Pernah ke Nunukan? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "a": "INDONESIA",
+   "b": "MALAYSIA"
+  },
+  {
+   "text": "NKRI HARGA MATI",
+   "sub": "TUGU GARUDA PERKASA"
+  },
+  {
+   "text": "KE TAWAU"
+  },
+  {},
+  {
+   "text": "No. 47 / 1999"
+  },
+  {}
+ ],
+ "style": {
+  "sky": "sunset",
+  "cap": "strip",
+  "title": "bounce",
+  "tfont": "bangers",
+  "bfont": "baloo",
+  "trans": [
+   "iris",
+   "tear"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 2
+ },
+ "palette": {
+  "bg1": "#5B2A6E",
+  "bg2": "#E7B8E0",
+  "card": "#FFF0F6",
+  "ink": "#2A1230",
+  "accent": "#F5B700"
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/NbvXA1EZSAXjyZlDfRZV/W2CprFWr7ktHO4yGfCc5/content.mp3?Expires=1796677200&KeyName=assets-cdn-key-1&Signature=TwMmckApOBizRk3EM6Z9e7E-AkM="
+}

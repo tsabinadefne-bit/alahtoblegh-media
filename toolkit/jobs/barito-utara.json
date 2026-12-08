@@ -1,0 +1,63 @@
+{
+ "slug": "barito-utara",
+ "city": "BARITO UTARA",
+ "subtitle": "KALIMANTAN TENGAH",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "perisai",
+  "dayak",
+  "area",
+  "bridge",
+  "klotok"
+ ],
+ "facts": [
+  "Ibu kotanya Muara Teweh, di tepi Sungai Barito!",
+  "Mottonya Iya Mulik Bengkang Turan, artinya pantang menyerah sebelum berhasil!",
+  "Di Muara Teweh berdiri Monumen Panglima Batur, pahlawan Dayak!",
+  "Luas wilayahnya sekitar 10.152 kilometer persegi!",
+  "Ada Jembatan Pangulu Iban yang membentang di Muara Teweh!"
+ ],
+ "ending": "Pernah ke Barito Utara? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] BARITO UTARA! Kalimantan Tengah! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Muara Teweh, di tepi Sungai Barito! [proudly] Yang kedua: mottonya Iya Mulik Bengkang Turan, artinya pantang menyerah sebelum berhasil! [surprised] Yang ketiga — di Muara Teweh berdiri Monumen Panglima Batur, pahlawan Dayak! Yang keempat: luas wilayahnya sekitar 10.152 kilometer persegi! [happy] Dan yang kelima: ada Jembatan Pangulu Iban yang membentang di Muara Teweh! [warmly] Pernah ke Barito Utara? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "MUARA TEWEH"
+  },
+  {
+   "text": "IYA MULIK"
+  },
+  {},
+  {
+   "text": "± 10.152 km²"
+  },
+  {},
+  {
+   "text": "SUNGAI BARITO"
+  }
+ ],
+ "palette": {
+  "bg1": "#5B2A6E",
+  "bg2": "#E7B8E0",
+  "card": "#FFF0F6",
+  "ink": "#2A1230",
+  "accent": "#F5B700"
+ },
+ "emoji": "🌉",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "bounce",
+  "tfont": "titan",
+  "bfont": "patrick",
+  "trans": [
+   "slide",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 26
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/7cOEHVoATZfy1h64igsX/Xp9tEYoiAJc2tzT9MG2E/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=AiRpGIHcctnZRGGI6CFu7bOIDCM="
+}

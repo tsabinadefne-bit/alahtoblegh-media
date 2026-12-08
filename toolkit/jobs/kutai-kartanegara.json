@@ -1,0 +1,58 @@
+{
+ "slug": "kutai-kartanegara",
+ "city": "KUTAI KARTANEGARA",
+ "subtitle": "KALIMANTAN TIMUR",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "scroll",
+  "map",
+  "palace",
+  "festival",
+  "city",
+  "perisai"
+ ],
+ "facts": [
+  "Di sinilah Kerajaan Kutai Martadipura, kerajaan Hindu tertua di Indonesia, dengan tujuh prasasti Yupa!",
+  "Pusat kerajaan tertua itu diyakini ada di Muara Kaman!",
+  "Ibu kotanya Tenggarong, tempat Museum Mulawarman yang dulunya istana Kesultanan Kutai!",
+  "Di sini ada Festival Erau, disebut festival budaya tertua di Indonesia! Erau berasal dari kata eroh, artinya ramai!",
+  "Sebagian wilayah Ibu Kota Nusantara juga masuk Kutai Kartanegara!"
+ ],
+ "ending": "Pernah ke Kutai Kartanegara? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] KUTAI KARTANEGARA! Kalimantan Timur! Ini lima faktanya! [proudly] Yang pertama — di sinilah Kerajaan Kutai Martadipura, kerajaan Hindu tertua di Indonesia, dengan tujuh prasasti Yupa! [curious] Yang kedua: pusat kerajaan tertua itu diyakini ada di Muara Kaman! Yang ketiga — ibu kotanya Tenggarong, tempat Museum Mulawarman, yang dulunya istana Kesultanan Kutai! [happy] Yang keempat: di sini ada Festival Erau, disebut festival budaya tertua di Indonesia! Erau berasal dari kata eroh, artinya ramai! [surprised] Dan yang kelima: sebagian wilayah Ibu Kota Nusantara juga masuk Kutai Kartanegara! [warmly] Pernah ke Kutai Kartanegara? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "text": "PRASASTI YUPA"
+  },
+  {},
+  {},
+  {},
+  {},
+  {
+   "text": "KUKAR"
+  }
+ ],
+ "palette": {
+  "bg1": "#1E5B3A",
+  "bg2": "#8FD3A8",
+  "card": "#FFF3DC",
+  "ink": "#1E1A1A",
+  "accent": "#E23D2E"
+ },
+ "style": {
+  "sky": "dawn",
+  "cap": "postcard",
+  "title": "bounce",
+  "tfont": "bungee",
+  "bfont": "patrick",
+  "trans": [
+   "flip",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 6
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/hoHburdT0UI25NzNBisf/1Yr0n8BTdQYIKAU9BWmQ/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=RpcXb45jYmeFe7ncw8EvjNY1mb4="
+}

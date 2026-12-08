@@ -1,0 +1,59 @@
+{
+ "slug": "mempawah",
+ "city": "MEMPAWAH",
+ "subtitle": "KALIMANTAN BARAT",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "area",
+  "festival",
+  "ship",
+  "harbor",
+  "mangrove"
+ ],
+ "facts": [
+  "Ibu kotanya Mempawah, di pesisir barat Kalimantan!",
+  "Luasnya sekitar 2.797 kilometer persegi!",
+  "Di sinilah tradisi Robo-robo, digelar setiap Rabu terakhir bulan Safar!",
+  "Robo-robo memperingati kedatangan Opu Daeng Menambon tahun 1737, diiringi 40 perahu!",
+  "Ada Pelabuhan Internasional Kijing di Mempawah!"
+ ],
+ "ending": "Pernah ke Mempawah? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] MEMPAWAH! Kalimantan Barat! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Mempawah, di pesisir barat Kalimantan! [proudly] Yang kedua: luasnya sekitar 2.797 kilometer persegi! [surprised] Yang ketiga — di sinilah tradisi Robo-robo, digelar setiap Rabu terakhir bulan Safar! Yang keempat: Robo-robo memperingati kedatangan Opu Daeng Menambon tahun 1737, diiringi 40 perahu! [happy] Dan yang kelima: ada Pelabuhan Internasional Kijing di Mempawah! [warmly] Pernah ke Mempawah? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "MEMPAWAH"
+  },
+  {
+   "text": "± 2.797 km²"
+  },
+  {},
+  {},
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#5B2A6E",
+  "bg2": "#E7B8E0",
+  "card": "#FFF0F6",
+  "ink": "#2A1230",
+  "accent": "#F5B700"
+ },
+ "emoji": "⛵",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "hang",
+  "tfont": "lilita",
+  "bfont": "baloo",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 44
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/Gtv5nKVyJBopDSLanynU/0hhMVz6x2XY3tA5ikC59/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=UuWW4UWXb-Fj91MOpmcojhKpLxs="
+}

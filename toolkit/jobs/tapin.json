@@ -1,0 +1,61 @@
+{
+ "slug": "tapin",
+ "city": "TAPIN",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "sign",
+  "area",
+  "megalith",
+  "palace",
+  "dayak"
+ ],
+ "facts": [
+  "Ibu kotanya Rantau!",
+  "Mottonya: Barelok!",
+  "Luasnya sekitar 2.175 kilometer persegi, dengan penduduk hampir 200 ribu jiwa!",
+  "Ada situs Candi Laras di Kecamatan Candi Laras Selatan!",
+  "Di Desa Lawahan ada rumah adat Banjar, Rumah Bubungan Tinggi!"
+ ],
+ "ending": "Pernah ke Tapin? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] TAPIN! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — ibu kotanya Rantau! [proudly] Yang kedua: mottonya: Barelok! [surprised] Yang ketiga — luasnya sekitar 2.175 kilometer persegi, dengan penduduk hampir 200 ribu jiwa! Yang keempat: ada situs Candi Laras di Kecamatan Candi Laras Selatan! [happy] Dan yang kelima: di Desa Lawahan ada rumah adat Banjar, Rumah Bubungan Tinggi! [warmly] Pernah ke Tapin? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "RANTAU"
+  },
+  {
+   "text": "BARELOK"
+  },
+  {
+   "text": "± 2.175 km²"
+  },
+  {},
+  {},
+  {}
+ ],
+ "palette": {
+  "bg1": "#2B2024",
+  "bg2": "#E9A23B",
+  "card": "#FFF1D0",
+  "ink": "#1A1214",
+  "accent": "#C8102E"
+ },
+ "emoji": "🏠",
+ "style": {
+  "sky": "day",
+  "cap": "strip",
+  "title": "bounce",
+  "tfont": "luckiest",
+  "bfont": "fredoka",
+  "trans": [
+   "tear",
+   "iris"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 23
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/PwESAqzUXUREVgIiOlQa/PTgdyl0sWznW5fQGJVUY/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=5f5AOYjhcHuiL5WF_p_kvMOS_Eg="
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "balangan",
+ "city": "BALANGAN",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "calendar",
+  "capital",
+  "sign",
+  "mine",
+  "area",
+  "dayak"
+ ],
+ "facts": [
+  "Balangan dibentuk 25 Februari 2003, dari wilayah timur Hulu Sungai Utara!",
+  "Ibu kotanya Paringin!",
+  "Mottonya Sanggam, singkatan dari Sanggup Bagawi Gasan Masyarakat!",
+  "Tambang batu bara Adaro juga mencakup wilayah Balangan!",
+  "Luasnya sekitar 1.800 kilometer persegi, dengan penduduk sekitar 136 ribu jiwa!"
+ ],
+ "ending": "Pernah ke Balangan? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] BALANGAN! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — balangan dibentuk 25 Februari 2003, dari wilayah timur Hulu Sungai Utara! [proudly] Yang kedua: ibu kotanya Paringin! [surprised] Yang ketiga — mottonya Sanggam, singkatan dari Sanggup Bagawi Gasan Masyarakat! Yang keempat: tambang batu bara Adaro juga mencakup wilayah Balangan! [happy] Dan yang kelima: luasnya sekitar 1.800 kilometer persegi, dengan penduduk sekitar 136 ribu jiwa! [warmly] Pernah ke Balangan? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "day": "25",
+   "month": "FEB",
+   "year": "2003"
+  },
+  {
+   "name": "PARINGIN"
+  },
+  {
+   "text": "SANGGAM"
+  },
+  {},
+  {
+   "text": "± 1.800 km²"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#0F4C75",
+  "bg2": "#9AD0EC",
+  "card": "#FFF6E0",
+  "ink": "#10202E",
+  "accent": "#F2BE22"
+ },
+ "emoji": "🏞️",
+ "style": {
+  "sky": "dawn",
+  "cap": "bubble",
+  "title": "hang",
+  "tfont": "lilita",
+  "bfont": "baloo",
+  "trans": [
+   "slide",
+   "flip"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 19
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/mRA7Ubcm2vRhiKdw4I0F/voxW8OzJJ05hujWgbHqz/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=BispMJBT6NNT0NdtBTR_cf9gVkU="
+}

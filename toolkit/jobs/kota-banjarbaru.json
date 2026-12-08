@@ -1,0 +1,65 @@
+{
+ "slug": "kota-banjarbaru",
+ "city": "BANJARBARU",
+ "subtitle": "KALIMANTAN SELATAN",
+ "palette_idx": 0,
+ "title_scene": "mountain",
+ "scenes": [
+  "capital",
+  "gold",
+  "sign",
+  "districts",
+  "calendar",
+  "sasirangan"
+ ],
+ "facts": [
+  "Sejak 2022, Banjarbaru resmi jadi ibu kota Kalimantan Selatan, menggantikan Banjarmasin!",
+  "Di Cempaka ada pendulangan intan tradisional yang sudah ada sejak abad ke-9!",
+  "Julukannya Kota Idaman!",
+  "Wilayahnya terdiri dari 5 kecamatan.",
+  "Banjarbaru resmi jadi kota otonom tahun 1999, pisah dari Kabupaten Banjar!"
+ ],
+ "ending": "Pernah ke Banjarbaru? Tulis di komentar, dan follow @alahtoblegh biar nggak ketinggalan fakta daerah lainnya!",
+ "script": "[excited] BANJARBARU! Kalimantan Selatan! Ini lima faktanya! [curious] Yang pertama — sejak 2022, Banjarbaru resmi jadi ibu kota Kalimantan Selatan, menggantikan Banjarmasin! [proudly] Yang kedua: di Cempaka ada pendulangan intan tradisional yang sudah ada sejak abad ke-9! [surprised] Yang ketiga — julukannya Kota Idaman! Yang keempat: wilayahnya terdiri dari 5 kecamatan. [happy] Dan yang kelima: banjarbaru resmi jadi kota otonom tahun 1999, pisah dari Kabupaten Banjar! [warmly] Pernah ke Banjarbaru? Tulis di komentar! [excited] Dan jangan lupa follow alahtoblegh, biar nggak ketinggalan fakta daerah lainnya!",
+ "scene_args": [
+  {
+   "name": "IBU KOTA KALSEL"
+  },
+  {},
+  {
+   "text": "KOTA IDAMAN"
+  },
+  {
+   "num": "5"
+  },
+  {
+   "day": "20",
+   "month": "APR",
+   "year": "1999"
+  },
+  {}
+ ],
+ "palette": {
+  "bg1": "#1E5B3A",
+  "bg2": "#8FD3A8",
+  "card": "#FFF3DC",
+  "ink": "#1E1A1A",
+  "accent": "#E23D2E"
+ },
+ "emoji": "💎",
+ "style": {
+  "sky": "day",
+  "cap": "sticky",
+  "title": "stamp",
+  "tfont": "lilita",
+  "bfont": "baloo",
+  "trans": [
+   "tear",
+   "flip"
+  ],
+  "num": "big",
+  "theme": "kalimantan",
+  "kvar": 12
+ },
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/6bNdullbx6bCyPXZAno4/Dxoa74GttkmpIUUXPKzS/content.mp3?Expires=1796698800&KeyName=assets-cdn-key-1&Signature=D6ZH5GiuSqsnFwY2AtblpG_r5o8="
+}

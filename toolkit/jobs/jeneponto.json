@@ -1,0 +1,25 @@
+{
+ "slug": "jeneponto",
+ "city": "JENEPONTO",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 7,
+ "title_scene": "lake",
+ "scenes": [
+  "lake",
+  "palace",
+  "city",
+  "mountain",
+  "beach",
+  "chat"
+ ],
+ "facts": [
+  "Jeneponto dikenal sebagai Kota Kuda!",
+  "Kuda jadi simbol daerah, sampai diabadikan dalam bentuk patung kuda.",
+  "Di sini ada coto kuda dan gantala jarang, olahan daging kuda khas Jeneponto.",
+  "Julukan lainnya: Butta Turatea.",
+  "Jeneponto punya 11 kecamatan, dengan ibu kota di Kecamatan Binamu."
+ ],
+ "ending": "Pernah ke Jeneponto? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] JENEPONTO! Sulawesi Selatan! Lima fakta, gas! [curious] Fakta satu — Jeneponto dikenal sebagai… KOTA KUDA! Fakta dua: kuda jadi simbol daerah — sampai diabadikan dalam bentuk patung kuda! [surprised] Fakta tiga — di sini ada coto KUDA dan gantala jarang, olahan daging kuda khas Jeneponto! Fakta empat: julukan lainnya… Butta Turatea. [happy] Fakta lima: Jeneponto punya 11 kecamatan, dengan ibu kota di Kecamatan Binamu! [warmly] Pernah ke Jeneponto? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/1O4EX6l8BapHK125fsFz/YEnqaWMVHO9qjd3VroIq/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=Z-7mX-4cuuFAk9Nt0bs6c3YJblo="
+}

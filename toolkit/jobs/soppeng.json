@@ -1,0 +1,51 @@
+{
+ "slug": "soppeng",
+ "city": "SOPPENG",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 1,
+ "title_scene": "battree",
+ "scenes": [
+  "battree",
+  "battree",
+  "figure",
+  "rain",
+  "law",
+  "chat"
+ ],
+ "facts": [
+  "Soppeng dijuluki Kota Kalong, alias kota kelelawar!",
+  "Ribuan kelelawar bergelantungan di pohon asam, tepat di tengah kota Watansoppeng.",
+  "Konon, kelelawar itu sudah ada sebelum Raja Soppeng yang pertama.",
+  "Ada mitos: kalau kelelawarnya tiba-tiba hilang, itu pertanda bencana.",
+  "Pemda membuat perda yang melarang menebang pohon di pusat kota demi kelelawar."
+ ],
+ "ending": "Pernah ke Soppeng? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] SOPPENG! Sulawesi Selatan! Lima fakta, simak! [surprised] Fakta satu — Soppeng dijuluki KOTA KALONG… alias kota kelelawar! Fakta dua: ribuan kelelawar bergelantungan di pohon asam… tepat di tengah kota Watansoppeng! [curious] Fakta tiga: konon, kelelawar itu sudah ada sebelum Raja Soppeng yang pertama! [whispers] Fakta empat… ada mitos, kalau kelelawarnya tiba-tiba hilang… itu pertanda bencana. [happy] Fakta lima: pemerintah daerah sampai membuat perda, melarang menebang pohon di pusat kota demi kelelawar! [warmly] Pernah ke Soppeng? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/V5H7n3qNPYwXhVJibKX0/6CqRqohI5qBiU6nmP62i/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=eGNOqdVpS0gkav0KfqM7DeDSSZs=",
+ "style": {
+  "sky": "sunset",
+  "cap": "sticky",
+  "title": "stamp",
+  "tfont": "anton",
+  "bfont": "baloo",
+  "trans": [
+   "iris",
+   "flip",
+   "slide"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {},
+  {
+   "text": "RAJA SOPPENG",
+   "rooster": false
+  },
+  {},
+  {
+   "text": "PERDA"
+  },
+  {}
+ ]
+}

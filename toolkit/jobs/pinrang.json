@@ -1,0 +1,52 @@
+{
+ "slug": "pinrang",
+ "city": "PINRANG",
+ "subtitle": "SULAWESI SELATAN",
+ "palette_idx": 8,
+ "title_scene": "sawah",
+ "scenes": [
+  "sawah",
+  "sign",
+  "area",
+  "mangrove",
+  "districts",
+  "chat"
+ ],
+ "facts": [
+  "Pinrang dikenal sebagai salah satu lumbung padi Sulawesi Selatan!",
+  "Tahun 2021 produksi padinya 553 ribu ton lebih, peringkat ketiga di Sulsel setelah Bone dan Wajo.",
+  "Luas sawahnya mencapai sekitar 50 ribu hektare.",
+  "Pinrang jadi lokasi pertama di Sulsel untuk optimalisasi lahan rawa jadi sawah.",
+  "Pinrang punya 12 kecamatan, dengan ibu kota di Kecamatan Watang Sawitto."
+ ],
+ "ending": "Pernah ke Pinrang? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "script": "[excited] PINRANG! Sulawesi Selatan! Ini lima faktanya! [proudly] Fakta satu — Pinrang dikenal sebagai salah satu LUMBUNG PADI Sulawesi Selatan! [curious] Fakta dua: tahun 2021, produksi padinya 553 ribu ton lebih… peringkat ketiga di Sulsel, setelah Bone dan Wajo! Fakta tiga: luas sawahnya mencapai sekitar 50 ribu hektare. [surprised] Fakta empat — Pinrang jadi lokasi PERTAMA di Sulsel untuk program optimalisasi lahan rawa jadi sawah! [happy] Fakta lima: Pinrang punya 12 kecamatan, dengan ibu kota di Kecamatan Watang Sawitto! [warmly] Pernah ke Pinrang? Tulis di komentar, dan tag temanmu yang asli Sulawesi Selatan!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/qrXN6kvIeFvjXAEetx3H/9Ziy6K57xIhAYf45BVqG/content.mp3?Expires=1796540400&KeyName=assets-cdn-key-1&Signature=1qIIiCz2BI45cKJ7IEuW_zmKz7s=",
+ "style": {
+  "sky": "day",
+  "cap": "postcard",
+  "title": "hang",
+  "tfont": "bungee",
+  "bfont": "fredoka",
+  "trans": [
+   "tear",
+   "zoom"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {},
+  {
+   "text": "553 RIBU TON",
+   "sub": "produksi padi 2021"
+  },
+  {
+   "text": "50 RIBU HA"
+  },
+  {},
+  {
+   "num": "12"
+  },
+  {}
+ ]
+}

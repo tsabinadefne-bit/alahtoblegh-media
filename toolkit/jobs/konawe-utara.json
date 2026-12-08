@@ -1,0 +1,53 @@
+{
+ "slug": "konawe-utara",
+ "city": "KONAWE UTARA",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 8,
+ "title_scene": "mountain",
+ "scenes": [
+  "calendar",
+  "capital",
+  "mine",
+  "mine",
+  "area",
+  "chat"
+ ],
+ "facts": [
+  "Kabupaten ini dibentuk 2 Januari 2007, dari tujuh kecamatan utara Kabupaten Konawe!",
+  "Ibu kotanya di Wanggudu.",
+  "Potensi nikelnya ditaksir sekitar 500 juta ton!",
+  "Konawe Utara masuk Kawasan Andalan Pertambangan Nikel di Sulawesi Tenggara.",
+  "Luas wilayahnya sekitar 5.100 kilometer persegi!"
+ ],
+ "ending": "Pernah ke Konawe Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] KONAWE UTARA! Sulawesi Tenggara! Ada lima fakta, gas! [curious] Yang pertama — kabupaten ini dibentuk tanggal 2 Januari 2007, dari tujuh kecamatan bagian utara Kabupaten Konawe! [proudly] Yang kedua: ibu kotanya di Wanggudu! [surprised] Yang ketiga — potensi nikelnya ditaksir sekitar 500 juta ton! Yang keempat: Konawe Utara masuk Kawasan Andalan Pertambangan Nikel di Sulawesi Tenggara. [happy] Dan yang kelima: luas wilayahnya sekitar 5.100 kilometer persegi! [warmly] Pernah ke Konawe Utara? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/yh39NyA6Sb5YrdhVTbAe/ZDfaz7VCSDOoIr4G44pZ/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=J1Eij7ydReJrelD3_hRUZqZcwvo=",
+ "style": {
+  "sky": "day",
+  "cap": "sticky",
+  "title": "stamp",
+  "tfont": "luckiest",
+  "bfont": "fredoka",
+  "trans": [
+   "tear",
+   "zoom"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "day": "2",
+   "month": "JANUARI",
+   "year": "2007"
+  },
+  {
+   "name": "WANGGUDU"
+  },
+  {},
+  {},
+  {
+   "text": "5.100 km²"
+  },
+  {}
+ ]
+}

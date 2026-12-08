@@ -1,0 +1,57 @@
+{
+ "slug": "buton-selatan",
+ "city": "BUTON SELATAN",
+ "subtitle": "SULAWESI TENGGARA",
+ "palette_idx": 5,
+ "title_scene": "beach",
+ "scenes": [
+  "law",
+  "calendar",
+  "capital",
+  "people",
+  "islands",
+  "chat"
+ ],
+ "facts": [
+  "Kabupaten ini resmi dibentuk lewat Undang-Undang Nomor 16 Tahun 2014!",
+  "Tanggal berdirinya 24 Juli 2014, mekar dari Kabupaten Buton.",
+  "Ibu kotanya ada di Batauga!",
+  "Salah satu alasan pemekarannya: akses yang jauh menghambat pelayanan warga.",
+  "Ada 7 kecamatan, termasuk kawasan Pulau Siompu yang cantik!"
+ ],
+ "ending": "Pernah ke Buton Selatan? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "script": "[excited] BUTON SELATAN! Sulawesi Tenggara! Ada lima fakta, gas! [curious] Yang pertama — kabupaten ini resmi dibentuk lewat Undang-Undang Nomor 16 Tahun 2014! Yang kedua: tanggal berdirinya 24 Juli 2014… mekar dari Kabupaten Buton. [proudly] Yang ketiga: ibu kotanya ada di Batauga! [surprised] Yang keempat — salah satu alasan pemekarannya: akses yang jauh menghambat pelayanan warga! [happy] Dan yang kelima: ada 7 kecamatan, termasuk kawasan Pulau Siompu yang cantik! [warmly] Pernah ke Buton Selatan? Tulis di komentar, dan tag temanmu yang asli Sulawesi Tenggara!",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/ee171f74fe454cc6b9ee2e53b94140f2/content_generation/0IztSLP7aqfEoSO97E7u/5LEsYPfAKCFoRjCPlxjr/content.mp3?Expires=1796562000&KeyName=assets-cdn-key-1&Signature=obOJMomH4TSoEcJF2rqGZrqPORw=",
+ "style": {
+  "sky": "day",
+  "cap": "postcard",
+  "title": "stamp",
+  "tfont": "bungee",
+  "bfont": "baloo",
+  "trans": [
+   "flip",
+   "tear"
+  ],
+  "num": "big"
+ },
+ "scene_args": [
+  {
+   "text": "No. 16 / 2014"
+  },
+  {
+   "day": "24",
+   "month": "JULI",
+   "year": "2014"
+  },
+  {
+   "name": "BATAUGA"
+  },
+  {
+   "text": "PELAYANAN WARGA"
+  },
+  {
+   "num": "7 KECAMATAN"
+  },
+  {}
+ ]
+}
