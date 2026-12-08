@@ -1,0 +1,590 @@
+{
+"part": 2,
+"series": "SUMUR TUA",
+"next": "BAGIAN 3",
+"title_img": 3,
+"title_sfx": [
+"aud/well.mp3",
+0.0,
+2.0
+],
+"flicker": [
+2,
+4,
+6,
+8,
+43,
+44,
+46,
+47
+],
+"shake": [
+31,
+32,
+53,
+55,
+56
+],
+"scenes": [
+{
+"img": 1,
+"kind": "n",
+"a": [
+0.0,
+6.79
+],
+"t": "Sepuluh tahun aku menunggu di dasar sumur. Malam\nitu... akhirnya ada yang mendengar.",
+"pad": 0.8
+},
+{
+"img": 2,
+"kind": "n",
+"a": [
+6.79,
+10.21
+],
+"t": "Nanda keluar membawa lampu teplok. Tangannya\ngemetar.",
+"pad": 0.8
+},
+{
+"img": 3,
+"kind": "n",
+"a": [
+10.21,
+15.77
+],
+"t": "Tali timba bergerak sendiri. Kriet... kriet...\nTimba naik pelan dari kegelapan.",
+"pad": 0.8,
+"sfx": [
+"aud/well.mp3",
+0.0,
+5.0,
+0.5,
+0.3
+]
+},
+{
+"img": 4,
+"kind": "d",
+"a": "aud/d04.mp3",
+"t": "Siapa... siapa di bawah sana?",
+"spk": "NANDA"
+},
+{
+"img": 5,
+"kind": "n",
+"a": [
+15.77,
+21.5
+],
+"t": "Timba sampai di bibir sumur. Isinya air merah...\ndan sebuah peci hitam yang basah.",
+"pad": 0.8
+},
+{
+"img": 6,
+"kind": "n",
+"a": [
+21.5,
+26.84
+],
+"t": "Nanda mengenalinya. Peci itu milikku. Peci yang\nkupakai di malam aku menghilang.",
+"pad": 0.8
+},
+{
+"img": 7,
+"kind": "d",
+"a": "aud/d07.mp3",
+"t": "Nduk... jangan percaya... Wiryo...",
+"spk": "SUARA DARI SUMUR"
+},
+{
+"img": 8,
+"kind": "n",
+"a": [
+26.84,
+30.88
+],
+"t": "Lampu teplok padam. Nanda berlari masuk dan\nmengunci pintu sampai subuh.",
+"pad": 0.8
+},
+{
+"img": 9,
+"kind": "n",
+"a": [
+30.88,
+37.42
+],
+"t": "Pagi itu, Nanda membawa peci itu ke surau. Mencari\nsatu orang yang dulu paling dekat denganku. Pak\nUdin.",
+"pad": 0.8
+},
+{
+"img": 10,
+"kind": "n",
+"a": [
+37.42,
+41.44
+],
+"t": "Pak Udin terdiam lama. Jarinya mengusap pinggiran\npeci itu.",
+"pad": 0.8
+},
+{
+"img": 11,
+"kind": "d",
+"a": "aud/d11.mp3",
+"t": "Ini peci Mbah Ruslan.\nSaya sendiri yang membelikannya, waktu Lebaran.",
+"spk": "PAK UDIN"
+},
+{
+"img": 12,
+"kind": "d",
+"a": "aud/d12.mp3",
+"t": "Pak Udin... malam Mbah hilang,\nsebenarnya apa yang terjadi?",
+"spk": "NANDA"
+},
+{
+"img": 13,
+"kind": "n",
+"a": [
+41.44,
+46.22
+],
+"t": "Pak Udin menoleh ke kiri dan ke kanan. Lalu ia\nbercerita dengan suara pelan.",
+"pad": 0.8
+},
+{
+"img": 14,
+"kind": "n",
+"a": [
+46.22,
+53.18
+],
+"t": "Sepuluh tahun lalu, Wiryo belum jadi kepala desa.\nIa pengusaha dari kota yang ingin membeli tanah di\nujung kampung.",
+"pad": 0.8
+},
+{
+"img": 15,
+"kind": "n",
+"a": [
+53.18,
+58.31
+],
+"t": "Di bawah tanah itu, ada sumber air terbesar di\nkampung ini. Akulah yang menemukannya.",
+"pad": 0.8
+},
+{
+"img": 16,
+"kind": "n",
+"a": [
+58.31,
+62.53
+],
+"t": "Wiryo menawarkan uang banyak. Ia ingin aku\nmenunjukkan titik sumbernya.",
+"pad": 0.8
+},
+{
+"img": 17,
+"kind": "n",
+"a": [
+62.53,
+66.77
+],
+"t": "Aku menolak. Kalau sumber itu disedot pabrik,\nsumur-sumur warga akan mati.",
+"pad": 0.8
+},
+{
+"img": 18,
+"kind": "d",
+"a": "aud/d18.mp3",
+"t": "Malam itu Mbah dijemput orang-orang Wiryo.\nKatanya mau mengecek sumur baru.\nMbah tidak pernah pulang.",
+"spk": "PAK UDIN"
+},
+{
+"img": 19,
+"kind": "n",
+"a": [
+66.77,
+71.3
+],
+"t": "Seminggu kemudian, Wiryo menyebar kabar. Ruslan\nkabur karena utang.",
+"pad": 0.8
+},
+{
+"img": 20,
+"kind": "n",
+"a": [
+71.3,
+75.77
+],
+"t": "Tak lama, pabrik air berdiri. Dan Wiryo terpilih\njadi kepala desa.",
+"pad": 0.8
+},
+{
+"img": 21,
+"kind": "n",
+"a": [
+75.77,
+81.09
+],
+"t": "Nanda pulang dengan dada sesak. Di jalan, ia\nmelihat antrean panjang di depan pabrik.",
+"pad": 0.8
+},
+{
+"img": 22,
+"kind": "n",
+"a": [
+81.09,
+86.2
+],
+"t": "Warga yang sumurnya kering, kini harus membeli\nair. Harganya naik setiap minggu.",
+"pad": 0.8
+},
+{
+"img": 23,
+"kind": "d",
+"a": "aud/d23.mp3",
+"t": "Kemarin lima ribu, sekarang delapan ribu sejeriken!\nMau mencekik kita?!",
+"spk": "WARGA"
+},
+{
+"img": 24,
+"kind": "n",
+"a": [
+86.2,
+91.2
+],
+"t": "Bu Sumi ada di antrean itu. Ia melihat Nanda, lalu\nmeludah ke tanah.",
+"pad": 0.8
+},
+{
+"img": 25,
+"kind": "d",
+"a": "aud/d25.mp3",
+"t": "Gara-gara keluargamu,\ncucuku sampai mandi pakai air beli.",
+"spk": "BU SUMI"
+},
+{
+"img": 26,
+"kind": "n",
+"a": [
+91.2,
+95.37
+],
+"t": "Nanda tidak membalas. Ia hanya menatap pagar\ntinggi pabrik itu.",
+"pad": 0.8
+},
+{
+"img": 27,
+"kind": "n",
+"a": [
+95.37,
+99.58
+],
+"t": "Di balik pagar itu, ada sesuatu yang sepuluh tahun\ndisembunyikan.",
+"pad": 0.8
+},
+{
+"img": 28,
+"kind": "n",
+"a": [
+99.58,
+104.58
+],
+"t": "Malam harinya, Nanda mengendap ke belakang pabrik.\nPeta sumurku ada di tangannya.",
+"pad": 0.8
+},
+{
+"img": 29,
+"kind": "n",
+"a": [
+104.58,
+110.23
+],
+"t": "Dari celah pagar, ia melihat sumur tua yang\nditutup cor beton. Tepat di titik tanda silang\nmerah.",
+"pad": 0.8
+},
+{
+"img": 30,
+"kind": "n",
+"a": [
+110.23,
+116.13
+],
+"t": "Di atas tutup beton itu, ada bekas cakaran.\nSeperti jari-jari... yang mencakar dari dalam.",
+"pad": 0.8
+},
+{
+"img": 31,
+"kind": "n",
+"a": [
+116.13,
+118.79
+],
+"t": "Tiba-tiba, sorot senter menyilaukan matanya.",
+"pad": 0.8
+},
+{
+"img": 32,
+"kind": "d",
+"a": "aud/d32.mp3",
+"t": "Hei! Siapa itu?! Jangan bergerak!",
+"spk": "SATPAM"
+},
+{
+"img": 33,
+"kind": "n",
+"a": [
+118.79,
+122.16
+],
+"t": "Nanda diseret ke pos jaga. Tak lama, sebuah mobil\nhitam datang.",
+"pad": 0.8
+},
+{
+"img": 34,
+"kind": "n",
+"a": [
+122.16,
+126.2
+],
+"t": "Pak Kades Wiryo turun. Senyumnya masih sama.\nTenang.",
+"pad": 0.8
+},
+{
+"img": 35,
+"kind": "d",
+"a": "aud/d35.mp3",
+"t": "Nak Nanda. Kakekmu dulu juga suka mengintip tanah orang.\nPulanglah... jangan bikin malu keluargamu lagi.",
+"spk": "PAK KADES"
+},
+{
+"img": 36,
+"kind": "n",
+"a": [
+126.2,
+130.39
+],
+"t": "Nanda dilepas. Tapi saat ia berbalik, Wiryo\nberbisik pada satpamnya.",
+"pad": 0.8
+},
+{
+"img": 37,
+"kind": "d",
+"a": "aud/d37.mp3",
+"t": "Awasi dia.\nJangan sampai dia menggali apa-apa.",
+"spk": "PAK KADES"
+},
+{
+"img": 38,
+"kind": "n",
+"a": [
+130.39,
+138.08
+],
+"t": "Wiryo mengira tidak ada yang mendengar. Tapi air\ndi bawah kakinya mendengar semuanya. Dan air...\nselalu membawa suara padaku.",
+"pad": 0.8
+},
+{
+"img": 39,
+"kind": "n",
+"a": [
+138.08,
+141.78
+],
+"t": "Pagi berikutnya, sumur di belakang rumah Nanda\nikut berubah merah.",
+"pad": 0.8
+},
+{
+"img": 40,
+"kind": "n",
+"a": [
+141.78,
+148.71
+],
+"t": "Nanda menatap airnya lama. Di permukaan, muncul\nbayangan lelaki tua berpeci. Menunjuk ke satu\narah.",
+"pad": 0.8
+},
+{
+"img": 41,
+"kind": "n",
+"a": [
+148.71,
+149.7
+],
+"t": "Ke arah surau.",
+"pad": 0.8
+},
+{
+"img": 42,
+"kind": "n",
+"a": [
+149.7,
+161.12
+],
+"t": "Di peta, dekat surau, ada sumur mati yang lama ditimbun.\nDari sumur itu, ada aliran air bawah tanah...\nlurus ke sumber di bawah pabrik.",
+"pad": 0.8
+},
+{
+"img": 43,
+"kind": "d",
+"a": "aud/d43.mp3",
+"t": "Mbah ingin aku turun...\nlewat sumur itu.",
+"spk": "NANDA"
+},
+{
+"img": 44,
+"kind": "n",
+"a": [
+161.12,
+165.83
+],
+"t": "Nanda menemui Pak Udin lagi. Kali ini, ia\nmenunjukkan peta itu.",
+"pad": 0.8
+},
+{
+"img": 45,
+"kind": "d",
+"a": "aud/d45.mp3",
+"t": "Sumur itu sudah lama ditimbun.\nKalau Nak Nanda yakin... saya bantu.",
+"spk": "PAK UDIN"
+},
+{
+"img": 46,
+"kind": "n",
+"a": [
+165.83,
+172.04
+],
+"t": "Tengah malam, mereka menggali di belakang surau.\nTanahnya gembur. Seperti pernah ditimbun ulang.",
+"pad": 0.8
+},
+{
+"img": 47,
+"kind": "n",
+"a": [
+172.04,
+177.94
+],
+"t": "Satu meter. Dua meter. Lalu cangkul Pak Udin\nmembentur batu bata tua. Bibir sumur.",
+"pad": 0.8,
+"sfx": [
+"aud/dig.mp3",
+0.0,
+6.0,
+0.6,
+0.0
+]
+},
+{
+"img": 48,
+"kind": "n",
+"a": [
+177.94,
+182.52
+],
+"t": "Lubang itu gelap dan dingin. Dari bawah, terdengar\nsuara air mengalir.",
+"pad": 0.8
+},
+{
+"img": 49,
+"kind": "n",
+"a": [
+182.52,
+187.23
+],
+"t": "Pak Udin mengikat tali di pinggang Nanda.\nPelan-pelan, Nanda turun membawa senter.",
+"pad": 0.8
+},
+{
+"img": 50,
+"kind": "n",
+"a": [
+187.23,
+192.5
+],
+"t": "Di dasar sumur, ada lorong sempit. Airnya setinggi\nlutut. Dingin seperti es.",
+"pad": 0.8
+},
+{
+"img": 51,
+"kind": "n",
+"a": [
+192.5,
+199.27
+],
+"t": "Senter Nanda menyorot sesuatu di dinding lorong.\nSebuah cangkul tua. Gagangnya diukir satu nama.\nRuslan.",
+"pad": 0.8
+},
+{
+"img": 52,
+"kind": "d",
+"a": "aud/d52.mp3",
+"t": "Mbah... Mbah ada di sini?",
+"spk": "NANDA"
+},
+{
+"img": 53,
+"kind": "n",
+"a": [
+199.27,
+203.72
+],
+"t": "Air di lorong tiba-tiba bergerak. Pelan... lalu\nmakin deras. Naik sampai ke pinggang.",
+"pad": 0.8
+},
+{
+"img": 54,
+"kind": "n",
+"a": [
+203.72,
+207.14
+],
+"t": "Nanda menarik tali, memberi tanda. Tapi tali itu\nterasa ringan.",
+"pad": 0.8
+},
+{
+"img": 55,
+"kind": "n",
+"a": [
+207.14,
+213.04
+],
+"t": "Di atas, Pak Udin tidak menjawab. Yang terdengar\njustru langkah kaki... dan bunyi pisau memotong\ntali.",
+"pad": 0.8,
+"sfx": [
+"aud/cut.mp3",
+0.0,
+5.0,
+0.7,
+2.0
+]
+},
+{
+"img": 56,
+"kind": "n",
+"a": [
+213.04,
+215.82
+],
+"t": "Tali jatuh ke air. Senter Nanda berkedip... lalu\npadam.",
+"pad": 0.8
+},
+{
+"img": 57,
+"kind": "n",
+"a": [
+215.82,
+220.37
+],
+"t": "Lalu dalam gelap itu... ada tangan dingin yang\nmenggenggam tangan Nanda.",
+"pad": 0.8
+},
+{
+"img": 57,
+"kind": "d",
+"a": "aud/d58.mp3",
+"t": "Nduk... akhirnya kau datang.",
+"spk": "SUARA DARI SUMUR",
+"pad": 1.5
+}
+]
+}
