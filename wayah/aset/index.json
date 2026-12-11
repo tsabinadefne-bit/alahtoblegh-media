@@ -6524,5 +6524,317 @@
   "isi": "Tandurlah lagi, Do. Sawah ini melikmu. Bapak sudah bisa pulang.",
   "catatan": "diambil dari video (sudah ada efek zoom)",
   "id": "memedi_sawah_b4_s19"
+ },
+ {
+  "id": "sumur_tua_b3_s02",
+  "file": "sumur_tua/sumur_tua_b3_s02.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 2,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Tangan kakek dan Nanda bergenggaman di lorong banjir"
+ },
+ {
+  "id": "sumur_tua_b3_s04",
+  "file": "sumur_tua/sumur_tua_b3_s04.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 4,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Nanda dituntun hantu kakek berpeci di lorong bata"
+ },
+ {
+  "id": "sumur_tua_b3_s05",
+  "file": "sumur_tua/sumur_tua_b3_s05.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 5,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Ujung lorong bawah tanah dengan cahaya biru"
+ },
+ {
+  "id": "sumur_tua_b3_s06",
+  "file": "sumur_tua/sumur_tua_b3_s06.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 6,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Nanda merangkak di celah batu sempit"
+ },
+ {
+  "id": "sumur_tua_b3_s07",
+  "file": "sumur_tua/sumur_tua_b3_s07.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 7,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Gua bawah tanah luas dengan kolam mata air"
+ },
+ {
+  "id": "sumur_tua_b3_s08",
+  "file": "sumur_tua/sumur_tua_b3_s08.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 8,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Mata air purba bercahaya di gua"
+ },
+ {
+  "id": "sumur_tua_b3_s09",
+  "file": "sumur_tua/sumur_tua_b3_s09.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 9,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Pipa besi raksasa menyedot mata air"
+ },
+ {
+  "id": "sumur_tua_b3_s10",
+  "file": "sumur_tua/sumur_tua_b3_s10.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 10,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Nanda menatap pipa-pipa raksasa di gua"
+ },
+ {
+  "id": "sumur_tua_b3_s13",
+  "file": "sumur_tua/sumur_tua_b3_s13.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 13,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Ruang di bawah lubang tertutup beton, bungkusan tikar"
+ },
+ {
+  "id": "sumur_tua_b3_s15",
+  "file": "sumur_tua/sumur_tua_b3_s15.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 15,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Sarung kotak-kotak dan tasbih kayu di batu basah"
+ },
+ {
+  "id": "sumur_tua_b3_s19",
+  "file": "sumur_tua/sumur_tua_b3_s19.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 19,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Tangan memegang korek api emas"
+ },
+ {
+  "id": "sumur_tua_b3_s20",
+  "file": "sumur_tua/sumur_tua_b3_s20.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 20,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Kilas balik: pria berjas mendorong kakek berpeci ke sumur"
+ },
+ {
+  "id": "sumur_tua_b3_s24",
+  "file": "sumur_tua/sumur_tua_b3_s24.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 24,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Lorong bata terendam penuh air"
+ },
+ {
+  "id": "sumur_tua_b3_s25",
+  "file": "sumur_tua/sumur_tua_b3_s25.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 25,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Celah langit-langit gua, cahaya biru dan pipa tua"
+ },
+ {
+  "id": "sumur_tua_b3_s27",
+  "file": "sumur_tua/sumur_tua_b3_s27.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 27,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Nanda memanjat pipa berkarat di lubang sempit"
+ },
+ {
+  "id": "sumur_tua_b3_s28",
+  "file": "sumur_tua/sumur_tua_b3_s28.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 28,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Pak Udin tergeletak di samping sumur galian malam hari"
+ },
+ {
+  "id": "sumur_tua_b3_s29",
+  "file": "sumur_tua/sumur_tua_b3_s29.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 29,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Dua satpam di bibir sumur, satu memegang pisau"
+ },
+ {
+  "id": "sumur_tua_b3_s30",
+  "file": "sumur_tua/sumur_tua_b3_s30.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 30,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Satpam menelepon di dekat sumur malam hari"
+ },
+ {
+  "id": "sumur_tua_b3_s31",
+  "file": "sumur_tua/sumur_tua_b3_s31.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 31,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Pak Kades merokok cerutu di kantor sambil menelepon"
+ },
+ {
+  "id": "sumur_tua_b3_s34",
+  "file": "sumur_tua/sumur_tua_b3_s34.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 34,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Pabrik air penuh air merah"
+ },
+ {
+  "id": "sumur_tua_b3_s35",
+  "file": "sumur_tua/sumur_tua_b3_s35.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 35,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Pekerja pabrik berlarian panik"
+ },
+ {
+  "id": "sumur_tua_b3_s44",
+  "file": "sumur_tua/sumur_tua_b3_s44.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 44,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Pak Udin menarik Nanda keluar dari sumur saat subuh"
+ },
+ {
+  "id": "sumur_tua_b3_s47",
+  "file": "sumur_tua/sumur_tua_b3_s47.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 47,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Nanda menunjukkan tasbih dan korek emas pada Pak Udin"
+ },
+ {
+  "id": "sumur_tua_b3_s50",
+  "file": "sumur_tua/sumur_tua_b3_s50.jpg",
+  "seri": "sumur_tua",
+  "bagian": 3,
+  "adegan": 50,
+  "rasio": "16:9",
+  "ukuran": [
+   1344,
+   768
+  ],
+  "isi": "Alat berat menuju surau, mobil hitam di belakang"
  }
 ]
