@@ -1,0 +1,258 @@
+{
+"part": 3,
+"series": "GAMELAN",
+"next": "BAGIAN 4",
+"title_img": 23,
+"title_sfx": [
+"aud/gong.mp3",
+0.0,
+2.0
+],
+"flicker": [
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16
+],
+"shake": [
+1,
+21,
+22
+],
+"scenes": [
+{
+"img": 1,
+"kind": "n",
+"a": [
+0.0,
+6.43
+],
+"t": "Tarno lari dari balai desa. Menjerit.\nMenabrak pagar. Lalu jatuh di jalan tanah.",
+"pad": 0.8
+},
+{
+"img": 2,
+"kind": "n",
+"a": [
+6.43,
+12.81
+],
+"t": "Subuh itu, warga menemukannya meringkuk di\nbawah kentongan pos ronda. Matanya kosong.",
+"pad": 0.8
+},
+{
+"img": 3,
+"kind": "d",
+"a": "aud/d03.mp3",
+"t": "Bukan aku... Juragan yang nyuruh...\nAku cuma yang menggali...",
+"spk": "TARNO"
+},
+{
+"img": 4,
+"kind": "n",
+"a": [
+12.81,
+19.02
+],
+"t": "Sekar dan Mbah Joyo mendengarnya. Tapi\nsebelum Tarno bicara lebih jauh, Pak Kades\ndatang.",
+"pad": 0.8
+},
+{
+"img": 5,
+"kind": "d",
+"a": "aud/d05.mp3",
+"t": "Sudah, sudah. Tarno ini kebanyakan minum.\nBawa pulang!",
+"spk": "PAK KADES"
+},
+{
+"img": 6,
+"kind": "n",
+"a": [
+19.02,
+25.88
+],
+"t": "Siang harinya, mobil hitam Juragan Danu\nberhenti di depan rumahku. Rumah yang kini\nditempati Sekar.",
+"pad": 0.8
+},
+{
+"img": 7,
+"kind": "d",
+"a": "aud/d07.mp3",
+"t": "Nduk, simbahmu sudah tenang di Jakarta.\nJangan bikin cerita.\nBesok pagi, alat berat datang.",
+"spk": "JURAGAN DANU"
+},
+{
+"img": 8,
+"kind": "n",
+"a": [
+25.88,
+32.64
+],
+"t": "Ia meletakkan amplop tebal di meja. Sekar\nmendorongnya kembali. Persis seperti yang\ndulu kulakukan.",
+"pad": 0.8
+},
+{
+"img": 9,
+"kind": "n",
+"a": [
+32.64,
+37.84
+],
+"t": "Malam itu, Sekar duduk di depan lemari\njatiku. Mencari apa saja yang bisa jadi\nbukti.",
+"pad": 0.8
+},
+{
+"img": 10,
+"kind": "n",
+"a": [
+37.84,
+44.7
+],
+"t": "Di laci paling bawah, ada buku tulis tua.\nSerat tembang. Tulisan tanganku sendiri.",
+"pad": 0.8
+},
+{
+"img": 11,
+"kind": "n",
+"a": [
+44.7,
+51.76
+],
+"t": "Halaman terakhirnya berjudul Pangeling.\nTembang pengingat. Kutulis sehari sebelum\npentas terakhirku.",
+"pad": 0.8
+},
+{
+"img": 12,
+"kind": "n",
+"a": [
+51.76,
+57.34
+],
+"t": "Di bawahnya ada satu kalimat. Kalau aku\nhilang... tembangkan ini di depan\nberingin.",
+"pad": 0.8
+},
+{
+"img": 13,
+"kind": "n",
+"a": [
+57.34,
+61.66
+],
+"t": "Malam itu juga, Sekar membawa buku itu ke\nrumah Mbah Joyo.",
+"pad": 0.8
+},
+{
+"img": 14,
+"kind": "d",
+"a": "aud/d14.mp3",
+"t": "Simbahmu selalu bilang...\ntembang bisa membangunkan yang tidur.",
+"spk": "MBAH JOYO"
+},
+{
+"img": 15,
+"kind": "d",
+"a": "aud/d15.mp3",
+"t": "Tapi aku tidak bisa nembang, Mbah.",
+"spk": "SEKAR"
+},
+{
+"img": 16,
+"kind": "d",
+"a": "aud/d16.mp3",
+"t": "Darah sinden mengalir di tubuhmu, Nduk.\nBesok pagi, kendangku ikut.",
+"spk": "MBAH JOYO"
+},
+{
+"img": 17,
+"kind": "n",
+"a": [
+61.66,
+67.26
+],
+"t": "Subuh. Kabut turun di punden. Dua alat\nberat sudah berdiri di depan beringin.",
+"pad": 0.8
+},
+{
+"img": 18,
+"kind": "n",
+"a": [
+67.26,
+72.35
+],
+"t": "Juragan Danu dan Pak Kades menunggu di\nsamping mobil. Tarno tidak kelihatan.",
+"pad": 0.8
+},
+{
+"img": 19,
+"kind": "n",
+"a": [
+72.35,
+77.32
+],
+"t": "Sekar berdiri sendirian di antara akar\nberingin. Memeluk serat tembangku.",
+"pad": 0.8
+},
+{
+"img": 20,
+"kind": "d",
+"a": "aud/d20.mp3",
+"t": "Minggir! Atau ikut ditimbun!",
+"spk": "JURAGAN DANU"
+},
+{
+"img": 21,
+"kind": "n",
+"a": [
+77.32,
+80.51
+],
+"t": "Mesin dinyalakan. Cakar besi terangkat\ntinggi.",
+"pad": 0.8,
+"sfx": [
+"aud/mesin.mp3",
+0.0,
+5.0,
+0.55,
+0.2
+]
+},
+{
+"img": 22,
+"kind": "n",
+"a": [
+80.51,
+85.12
+],
+"t": "Lalu dari arah balai desa... gong\nberbunyi. Sekali. Keras.",
+"pad": 0.8,
+"sfx": [
+"aud/gong.mp3",
+0.0,
+8.0,
+0.9,
+2.2
+]
+},
+{
+"img": 23,
+"kind": "n",
+"a": [
+85.12,
+89.965714
+],
+"t": "Untuk pertama kalinya... gamelan itu\nberbunyi di siang hari.",
+"pad": 1.8,
+"sfx": [
+"aud/gamelan.mp3",
+0.0,
+12.0,
+0.55,
+0.3
+]
+}
+]
+}
