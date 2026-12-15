@@ -1,0 +1,16 @@
+# Bank suara Wayah Sendakala
+
+Semua narasi, dialog, dan SFX hasil ElevenLabs. Ambil dari sini sebelum generate ulang.
+Gambar ada di aset/ (daftar lengkap di aset/index.json).
+
+## ayunan/ (AYUNAN Bagian 1–2)
+- n1.mp3 / n2.mp3: narasi Bagian 1 / 2 (BunayaHorror)
+- p1d04 Mbok Darmi "jangan dekati ayunan itu" (Ningsih); p1d13 Bu Rini "Ini siapa, Nak?" (Zulsyifah); p1d24 Sekar "dorong aku... ya?" (Mama Mini)
+- p2d05/d06/d09 Mbok Darmi; p2d10 Bu Rini; p2d13 Pak Karto "kita tebang" (Rafandra); p2d21 tulisan Sekar; p2d25 Sekar "aku di bawah... dingin" (Mama Mini)
+- SFX: swing (derit ayunan + jangkrik), giggle (tawa anak), chainsaw, knock (ketukan dari bawah lantai), hujan, gong, gamelan
+
+## keranda/ (KERANDA Bagian 1–4)
+Nama file: b<bagian>_<file asli> (narasi.mp3, dialog dNN, SFX).
+
+## sumur_tua_4/ (SUMUR TUA Bagian 4, YouTube)
+n1–n3 narasi (Ucan), dNN dialog, geyser, sirene, well, mesin, cave.
