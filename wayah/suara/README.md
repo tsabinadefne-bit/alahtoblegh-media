@@ -9,6 +9,12 @@ Gambar ada di aset/ (daftar lengkap di aset/index.json).
 - p2d05/d06/d09 Mbok Darmi; p2d10 Bu Rini; p2d13 Pak Karto "kita tebang" (Rafandra); p2d21 tulisan Sekar; p2d25 Sekar "aku di bawah... dingin" (Mama Mini)
 - SFX: swing (derit ayunan + jangkrik), giggle (tawa anak), chainsaw, knock (ketukan dari bawah lantai), hujan, gong, gamelan
 
+## ayunan/ (Bagian 3–4)
+- n3.mp3 / n4.mp3: narasi Bagian 3 / 4 (BunayaHorror)
+- p3d08 Karto "Sekar... sudah, Nak"; p3d13 Karto "serahkan pada saya"; p3d14 Rini "sudah saya kirim ke camat"; p3d18/d19 Mbok Darmi (pengakuan malam banjir); p3d25 Karto menjerit "Aku yang mendorongnya!"
+- p4d03 Karto bergumam (pengakuan); p4d10 Mbok Darmi "Maafkan Mbok, Nduk"; p4d16 Rini "sekarang Ibu yang dorong"; p4d19 Sekar "Makasih, Bu Guru"
+- SFX: dig (cangkul + kaleng), scream (jeritan pria dari jauh + anjing)
+
 ## keranda/ (KERANDA Bagian 1–4)
 Nama file: b<bagian>_<file asli> (narasi.mp3, dialog dNN, SFX).
 
