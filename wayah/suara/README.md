@@ -20,3 +20,7 @@ Nama file: b<bagian>_<file asli> (narasi.mp3, dialog dNN, SFX).
 
 ## sumur_tua_4/ (SUMUR TUA Bagian 4, YouTube)
 n1–n3 narasi (Ucan), dNN dialog, geyser, sirene, well, mesin, cave.
+
+## cermin_rias/ (CERMIN RIAS)
+- n1 narasi Bagian 1 (BunayaHorror); d05/d07 Mbah Sarinah (Ningsih); d06 Laras (Zulsyifah); d16 Ibu (Mama Mini); d20 bayangan berbisik (Zulsyifah); kain (kain jatuh + sisir)
+- Efek bayangan telat: wayah/tools/lag.py
