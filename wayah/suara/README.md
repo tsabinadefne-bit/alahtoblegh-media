@@ -25,3 +25,4 @@ n1–n3 narasi (Ucan), dNN dialog, geyser, sirene, well, mesin, cave.
 - n1 narasi Bagian 1 (BunayaHorror); d05/d07 Mbah Sarinah (Ningsih); d06 Laras (Zulsyifah); d16 Ibu (Mama Mini); d20 bayangan berbisik (Zulsyifah); kain (kain jatuh + sisir)
 - Efek bayangan telat: wayah/tools/lag.py
 - Bagian 2: n2 narasi; p2d04 Mbah Sarinah "kontraknya tujuh malam"; p2d07/d08 Mbah Kaum (Rafandra); p2d13/d14 Sulastri (Mama Mini, nenek); p2d20 bayangan "tiga malam lagi"
+- Bagian 3: n3 narasi; p3d10/d12 Mbah Sarinah; p3d15/d17 Mbah Kaum; p3d16 Laras; p3d20 bayangan "pintunya terbuka dari dua arah"
