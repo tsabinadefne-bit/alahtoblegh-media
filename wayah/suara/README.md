@@ -26,3 +26,4 @@ n1–n3 narasi (Ucan), dNN dialog, geyser, sirene, well, mesin, cave.
 - Efek bayangan telat: wayah/tools/lag.py
 - Bagian 2: n2 narasi; p2d04 Mbah Sarinah "kontraknya tujuh malam"; p2d07/d08 Mbah Kaum (Rafandra); p2d13/d14 Sulastri (Mama Mini, nenek); p2d20 bayangan "tiga malam lagi"
 - Bagian 3: n3 narasi; p3d10/d12 Mbah Sarinah; p3d15/d17 Mbah Kaum; p3d16 Laras; p3d20 bayangan "pintunya terbuka dari dua arah"
+- Bagian 4 (TAMAT): n4 narasi; p4d05 Laras; p4d06/d09 Sarinah asli (Ningsih); p4d21 bayangan "aku masih di sini, Laras"; pecah = SFX cermin pecah
