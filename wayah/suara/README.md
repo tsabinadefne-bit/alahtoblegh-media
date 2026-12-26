@@ -31,3 +31,4 @@ n1–n3 narasi (Ucan), dNN dialog, geyser, sirene, well, mesin, cave.
 ## JAM DINDING
 Suara: narator BunayaHorror, Dimas = Fikri, Simbah putri = Ningsih
 - Bagian 1: jd_n1 narasi; jd1_d07 Dimas; jd1_d08/d20 Simbah; jd_tick = SFX detak jam melambat lalu berhenti
+- Bagian 2: jd_n2 narasi; jd2_d07/d10 Ibu Sumirah (Mama Mini); jd2_d08 Dimas; jd2_d19 Simbah "giliran ibumu"
