@@ -9410,5 +9410,70 @@
   ],
   "isi": "Wajah nenek dalam gelap (kurang cocok, terlihat berbaring)",
   "id": "jam_dinding_k10"
+ },
+ {
+  "file": "aset/jam_dinding/jam_dinding_l01.jpg",
+  "seri": "jam_dinding",
+  "bagian": 3,
+  "adegan": null,
+  "rasio": "9:16",
+  "ukuran": [
+   768,
+   1344
+  ],
+  "isi": "Pemuda berlari dengan senter di jalan desa antara rumpun bambu",
+  "id": "jam_dinding_l01"
+ },
+ {
+  "file": "aset/jam_dinding/jam_dinding_l02.jpg",
+  "seri": "jam_dinding",
+  "bagian": 3,
+  "adegan": null,
+  "rasio": "9:16",
+  "ukuran": [
+   768,
+   1344
+  ],
+  "isi": "Pemuda menggenggam tangan tukang becak di bawah lampu jalan, anjing melolong",
+  "id": "jam_dinding_l02"
+ },
+ {
+  "file": "aset/jam_dinding/jam_dinding_l03.jpg",
+  "seri": "jam_dinding",
+  "bagian": 3,
+  "adegan": null,
+  "rasio": "9:16",
+  "ukuran": [
+   768,
+   1344
+  ],
+  "isi": "Tukang becak menggeliat saat fajar, pemuda lega, ayam jago",
+  "id": "jam_dinding_l03"
+ },
+ {
+  "file": "aset/jam_dinding/jam_dinding_l04.jpg",
+  "seri": "jam_dinding",
+  "bagian": 3,
+  "adegan": null,
+  "rasio": "9:16",
+  "ukuran": [
+   768,
+   1344
+  ],
+  "isi": "Bis malam di jalan berkelok, ibu berkerudung di jendela",
+  "id": "jam_dinding_l04"
+ },
+ {
+  "file": "aset/jam_dinding/jam_dinding_l05.jpg",
+  "seri": "jam_dinding",
+  "bagian": 3,
+  "adegan": null,
+  "rasio": "9:16",
+  "ukuran": [
+   768,
+   1344
+  ],
+  "isi": "Muka jam dinding, jarum berputar cepat (blur)",
+  "id": "jam_dinding_l05"
  }
 ]
